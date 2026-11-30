@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-29",
+ "source": "3_Daily Job Detail_Dated 11_23_26 - 11_29_26.xlsx",
+ "savedAt": "2026-11-30T13:47:11.191Z",
+ "total": 398.48,
+ "firstTotal": 398.48,
+ "jobs": [
+  {
+   "job": "442938451",
+   "type": "Leak - Plumbing - Water Lines",
+   "bu": "Plumbing Demand",
+   "dept": "Plumbing",
+   "tech": "Layne B.",
+   "techs": "Layne B.",
+   "opp": true,
+   "converted": true,
+   "warranty": false,
+   "recall": false,
+   "revenue": 398.48,
+   "soldBy": "",
+   "estimates": 1,
+   "estSales": 202.47,
+   "scheduled": "2026-11-29",
+   "isLead": false
+  }
+ ]
+}

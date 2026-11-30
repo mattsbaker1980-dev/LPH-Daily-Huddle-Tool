@@ -1,6 +1,6 @@
 {
  "date": "2026-11-09",
- "generatedAt": "2026-11-27T13:46:30.670Z",
+ "generatedAt": "2026-11-30T13:47:11.427Z",
  "plan": {
   "date": "2026-11-09",
   "capturedFrom": "0_Sold Work_Dated 11_09_26 - 11_09_26.xlsx",
@@ -954,7 +954,7 @@
        "appt": "09:30",
        "cls": "spp",
        "excluded": null,
-       "later": "board:2026-11-19"
+       "later": "2026-11-27"
       },
       {
        "job": "438359292",
@@ -1008,7 +1008,7 @@
        "appt": "13:00",
        "cls": "spp",
        "excluded": null,
-       "later": null
+       "later": "board:2026-11-30"
       },
       {
        "job": "346957119",
