@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "generatedAt": "2026-11-30T13:47:11.502Z",
+ "generatedAt": "2026-12-01T13:46:55.208Z",
  "plan": {
   "date": "2026-11-27",
   "capturedFrom": "1_Sold Work_Dated 11_27_26 - 11_27_26.xlsx",
@@ -408,11 +408,11 @@
  },
  "results": {
   "date": "2026-11-27",
-  "source": "3_Daily Job Detail_Dated 11_23_26 - 11_29_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 11_24_26 - 11_30_26.xlsx",
   "firstTotal": 5861.18,
   "depts": {
    "Plumbing": {
-    "actual": 5812.18,
+    "actual": 5557.23,
     "projection": 7433.53,
     "jobsCompleted": 21,
     "effects": [
@@ -420,15 +420,15 @@
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 1728,
-      "detail": "5 run vs 2 planned"
+      "amount": 2304,
+      "detail": "6 run vs 2 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -2080,
-      "detail": "1 of 5 converted (20% vs 72% plan)"
+      "amount": -2656,
+      "detail": "1 of 6 converted (17% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
@@ -442,8 +442,8 @@
       "key": "demand_fees",
       "cat": "demand",
       "label": "Fees on unconverted demand calls",
-      "amount": 158,
-      "detail": "2 call(s) with a dispatch/diagnostic fee"
+      "amount": 256,
+      "detail": "4 call(s) with a dispatch/diagnostic fee"
      },
      {
       "key": "spp_volume",
@@ -466,28 +466,21 @@
       "amount": 0,
       "detail": "— avg vs $350 plan",
       "jobs": []
-     },
-     {
-      "key": "wcn",
-      "cat": "wcn",
-      "label": "Revenue on warranty / callback / no-opportunity calls",
-      "amount": 352.95,
-      "detail": "2 job(s)"
      }
     ],
     "cats": {
      "demand": {
       "planned": 2,
-      "ran": 5,
+      "ran": 6,
       "converted": 1,
-      "convRate": 0.2,
+      "convRate": 0.16666666666666666,
       "planConv": 0.72,
       "avgTicket": 419.7,
       "planAvg": 800,
-      "revenue": 577.7,
+      "revenue": 675.7,
       "planRev": 1152,
       "plannedRan": 2,
-      "addedRan": 3,
+      "addedRan": 4,
       "missed": 0,
       "rescheduled": 0,
       "reclassed": 0
@@ -523,7 +516,7 @@
        },
        {
         "job": "442671727",
-        "tech": "Bill P.",
+        "tech": "Layne B.",
         "type": "Sold Work - Plumbing",
         "planned": 1958.74,
         "actual": 1958.74,
@@ -535,13 +528,55 @@
      },
      "wcn": {
       "planned": 0,
-      "ran": 4,
-      "revenue": 352.95
+      "ran": 3,
+      "revenue": 0
      }
     },
     "lists": {
      "missed": [],
      "added": [
+      {
+       "job": "443233681",
+       "type": "Water Heater Concern - Tankless - Age 6-12",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Josh T.",
+       "techs": "Josh T.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 2,
+       "estSales": 8530.38,
+       "scheduled": "2026-11-27",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "443234250",
+       "type": "Leak - Plumbing - Under Cabinet",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Josh T.",
+       "techs": "Josh T.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-11-27",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
       {
        "job": "443189380",
        "type": "Drain Stoppage - Interior Line",
@@ -564,44 +599,23 @@
        "plannedAs": null
       },
       {
-       "job": "442942460",
-       "type": "Non-Repair - Plumbing",
+       "job": "442867268",
+       "type": "Drain Stoppage - Interior Line",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Nick E.",
-       "techs": "Nick E.",
-       "opp": false,
+       "tech": "Josh T.",
+       "techs": "Josh T.",
+       "opp": true,
        "converted": false,
        "warranty": false,
        "recall": false,
-       "revenue": 0,
+       "revenue": 49,
        "soldBy": "",
        "estimates": 0,
        "estSales": 0,
        "scheduled": "2026-11-27",
        "isLead": false,
-       "cls": "wcn",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
-       "job": "443233681",
-       "type": "Water Heater Concern - Tankless - Age 6-12",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Josh T.",
-       "techs": "Josh T.",
-       "opp": false,
-       "converted": false,
-       "warranty": false,
-       "recall": false,
-       "revenue": 0,
-       "soldBy": "",
-       "estimates": 2,
-       "estSales": 8530.38,
-       "scheduled": "2026-11-27",
-       "isLead": false,
-       "cls": "wcn",
+       "cls": "demand",
        "planned": false,
        "plannedAs": null
       },
@@ -633,7 +647,7 @@
        "dept": "Plumbing",
        "tech": "Tylor H.",
        "techs": "Tylor H.",
-       "opp": false,
+       "opp": true,
        "converted": false,
        "warranty": false,
        "recall": false,
@@ -643,18 +657,18 @@
        "estSales": 875.57,
        "scheduled": "2026-11-27",
        "isLead": false,
-       "cls": "wcn",
+       "cls": "demand",
        "planned": false,
        "plannedAs": null
       },
       {
-       "job": "443234250",
-       "type": "Leak - Plumbing - Under Cabinet",
+       "job": "442942460",
+       "type": "Non-Repair - Plumbing",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Josh T.",
-       "techs": "Josh T.",
-       "opp": true,
+       "tech": "Nick E.",
+       "techs": "Nick E.",
+       "opp": false,
        "converted": false,
        "warranty": false,
        "recall": false,
@@ -664,34 +678,13 @@
        "estSales": 0,
        "scheduled": "2026-11-27",
        "isLead": false,
-       "cls": "demand",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
-       "job": "443236224",
-       "type": "Drain Stoppage - Interior Line",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Tylor H.",
-       "techs": "Tylor H.",
-       "opp": true,
-       "converted": true,
-       "warranty": false,
-       "recall": true,
-       "revenue": 303.95,
-       "soldBy": "",
-       "estimates": 1,
-       "estSales": 353.95,
-       "scheduled": "2026-11-27",
-       "isLead": false,
        "cls": "wcn",
        "planned": false,
        "plannedAs": null
       }
      ]
     },
-    "variance": -1621.35,
+    "variance": -1876.3,
     "waived": [
      {
       "job": "443233681",
@@ -712,13 +705,13 @@
     "unexplained": 0,
     "check": {
      "jobsAccounted": 21,
-     "sumOfJobs": 5812.18,
-     "explained": -1621.35,
+     "sumOfJobs": 5557.23,
+     "explained": -1876.3,
      "ok": true
     }
    },
    "Sewer Service": {
-    "actual": 49,
+    "actual": 303.95,
     "projection": 145.2,
     "jobsCompleted": 1,
     "effects": [
@@ -733,39 +726,32 @@
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -145.2,
-      "detail": "0 of 1 converted (0% vs 60% plan)"
+      "amount": 96.8,
+      "detail": "1 of 1 converted (100% vs 60% plan)"
      },
      {
       "key": "demand_ticket",
       "cat": "demand",
       "label": "Demand average ticket",
-      "amount": 0,
-      "detail": "— avg vs $242 plan",
+      "amount": 61.95,
+      "detail": "$304 avg vs $242 plan",
       "jobs": []
-     },
-     {
-      "key": "demand_fees",
-      "cat": "demand",
-      "label": "Fees on unconverted demand calls",
-      "amount": 49,
-      "detail": "1 call(s) with a dispatch/diagnostic fee"
      }
     ],
     "cats": {
      "demand": {
       "planned": 1,
       "ran": 1,
-      "converted": 0,
-      "convRate": 0,
+      "converted": 1,
+      "convRate": 1,
       "planConv": 0.6,
-      "avgTicket": null,
+      "avgTicket": 303.95,
       "planAvg": 242,
-      "revenue": 49,
+      "revenue": 303.95,
       "planRev": 145.2,
-      "plannedRan": 1,
-      "addedRan": 0,
-      "missed": 0,
+      "plannedRan": 0,
+      "addedRan": 1,
+      "missed": 1,
       "rescheduled": 0,
       "reclassed": 0
      },
@@ -784,17 +770,58 @@
      }
     },
     "lists": {
-     "missed": [],
-     "added": []
+     "missed": [
+      {
+       "job": "442867268",
+       "type": "Drain Stoppage - Main Line",
+       "bu": "Sewer Service",
+       "dept": "Sewer Service",
+       "status": "Scheduled",
+       "techs": "Josh T.",
+       "tags": "DEM, EMERG, Member, Responsive to Text, TGL OPP",
+       "opp": true,
+       "subtotal": 0,
+       "total": 0,
+       "soldBy": "",
+       "soldOn": "",
+       "appt": "09:19",
+       "cls": "demand",
+       "excluded": null,
+       "later": null
+      }
+     ],
+     "added": [
+      {
+       "job": "443236224",
+       "type": "Drain Stoppage - Main Line",
+       "bu": "Sewer Service",
+       "dept": "Sewer Service",
+       "tech": "Tylor H.",
+       "techs": "Tylor H.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 303.95,
+       "soldBy": "",
+       "estimates": 1,
+       "estSales": 353.95,
+       "scheduled": "2026-11-27",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      }
+     ]
     },
-    "variance": -96.2,
+    "variance": 158.75,
     "waived": [],
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
      "jobsAccounted": 1,
-     "sumOfJobs": 49,
-     "explained": -96.2,
+     "sumOfJobs": 303.95,
+     "explained": 158.75,
      "ok": true
     }
    },
@@ -841,13 +868,13 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 20% vs 72% - Avg $420 vs $800 - Ran 5 vs 2 scheduled (3 added). SPP: Conv 0% vs 40% - Ran 10 vs 10 scheduled. 2 dispatch fees not charged ($128, 2 with no reason in notes).",
-  "Sewer Service": "Demand: Conv 0% vs 60% - Ran 1 vs 1 scheduled.",
+  "Plumbing": "Demand: Conv 17% vs 72% - Avg $420 vs $800 - Ran 6 vs 2 scheduled (4 added). SPP: Conv 0% vs 40% - Ran 10 vs 10 scheduled. 2 dispatch fees not charged ($128, 2 with no reason in notes).",
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $304 vs $242 - Ran 1 vs 1 scheduled (1 didn't run, 1 added).",
   "Sewer Install": "On plan."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $1,621 ($5,812 vs $7,434). Ran 5 demand calls vs 2 planned (3 added during the day) +$1,728; converted 1 of 5 (20% vs 72%) -$2,080; average demand ticket $420 vs $800 -$380. Converted 0 of 10 (0% vs 40%) -$1,400. $353 came from warranty/callback/no-charge calls.",
-  "Sewer Service": "Sewer Service missed projection by $96 ($49 vs $145).",
+  "Plumbing": "Plumbing missed projection by $1,876 ($5,557 vs $7,434). Ran 6 demand calls vs 2 planned (4 added during the day) +$2,304; converted 1 of 6 (17% vs 72%) -$2,656; average demand ticket $420 vs $800 -$380. Converted 0 of 10 (0% vs 40%) -$1,400. $256 in dispatch fees on unconverted calls.",
+  "Sewer Service": "Sewer Service beat projection by $159 ($304 vs $145).",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 0 sewer estimate visit(s) ran vs 0 scheduled."
  }
 }

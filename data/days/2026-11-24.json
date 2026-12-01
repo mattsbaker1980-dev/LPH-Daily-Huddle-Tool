@@ -1,6 +1,6 @@
 {
  "date": "2026-11-24",
- "generatedAt": "2026-11-30T13:47:11.493Z",
+ "generatedAt": "2026-12-01T13:46:55.187Z",
  "plan": {
   "date": "2026-11-24",
   "capturedFrom": "0_Sold Work_Dated 11_24_26 - 11_24_26.xlsx",
@@ -850,7 +850,7 @@
  },
  "results": {
   "date": "2026-11-24",
-  "source": "3_Daily Job Detail_Dated 11_23_26 - 11_29_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 11_24_26 - 11_30_26.xlsx",
   "firstTotal": 13735.56,
   "depts": {
    "Plumbing": {
@@ -1319,16 +1319,16 @@
      ],
      "added": [
       {
-       "job": "442502726",
-       "type": "Non-Repair - Plumbing",
+       "job": "442542188",
+       "type": "Warranty Repair - Plumbing",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Layne B.",
-       "techs": "Layne B.",
+       "tech": "Derrick B.",
+       "techs": "Derrick B.",
        "opp": false,
        "converted": false,
        "warranty": false,
-       "recall": false,
+       "recall": true,
        "revenue": 0,
        "soldBy": "",
        "estimates": 0,
@@ -1361,27 +1361,6 @@
        "plannedAs": "excluded: Multi-day — counted on 11/17"
       },
       {
-       "job": "442498892",
-       "type": "Sump Pump Concern",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Ethan J.",
-       "techs": "Ethan J.",
-       "opp": false,
-       "converted": false,
-       "warranty": true,
-       "recall": false,
-       "revenue": 0,
-       "soldBy": "",
-       "estimates": 0,
-       "estSales": 0,
-       "scheduled": "2026-11-24",
-       "isLead": false,
-       "cls": "wcn",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
        "job": "442520287",
        "type": "Toilet Concern",
        "bu": "Plumbing Demand",
@@ -1403,15 +1382,78 @@
        "plannedAs": null
       },
       {
-       "job": "442654904",
-       "type": "Water Heater Concern - Tank - Age 0-6",
+       "job": "442498892",
+       "type": "Sump Pump Concern",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Nick E.",
-       "techs": "Nick E.",
+       "tech": "Ethan J.",
+       "techs": "Ethan J.",
        "opp": false,
        "converted": false,
        "warranty": true,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-11-24",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "442561095",
+       "type": "Leak - Plumbing - Water Lines",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Layne B.",
+       "techs": "Ben C., Layne B.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 1,
+       "estSales": 1958.74,
+       "scheduled": "2026-11-24",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "442572705",
+       "type": "Non-Repair - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Josh R.",
+       "techs": "Josh R.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-11-24",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "442502726",
+       "type": "Non-Repair - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Layne B.",
+       "techs": "Layne B.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
        "recall": false,
        "revenue": 0,
        "soldBy": "",
@@ -1430,48 +1472,6 @@
        "dept": "Plumbing",
        "tech": "Nick E.",
        "techs": "Nick E.",
-       "opp": false,
-       "converted": false,
-       "warranty": false,
-       "recall": false,
-       "revenue": 0,
-       "soldBy": "",
-       "estimates": 0,
-       "estSales": 0,
-       "scheduled": "2026-11-24",
-       "isLead": false,
-       "cls": "wcn",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
-       "job": "442542188",
-       "type": "Warranty Repair - Plumbing",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Derrick B.",
-       "techs": "Derrick B.",
-       "opp": false,
-       "converted": false,
-       "warranty": false,
-       "recall": true,
-       "revenue": 0,
-       "soldBy": "",
-       "estimates": 0,
-       "estSales": 0,
-       "scheduled": "2026-11-24",
-       "isLead": false,
-       "cls": "wcn",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
-       "job": "442572705",
-       "type": "Non-Repair - Plumbing",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Josh R.",
-       "techs": "Josh R.",
        "opp": false,
        "converted": false,
        "warranty": false,
@@ -1508,20 +1508,20 @@
        "plannedAs": null
       },
       {
-       "job": "442561095",
-       "type": "Leak - Plumbing - Water Lines",
+       "job": "442654904",
+       "type": "Water Heater Concern - Tank - Age 0-6",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Layne B.",
-       "techs": "Ben C., Layne B.",
+       "tech": "Nick E.",
+       "techs": "Nick E.",
        "opp": false,
        "converted": false,
-       "warranty": false,
+       "warranty": true,
        "recall": false,
        "revenue": 0,
        "soldBy": "",
-       "estimates": 1,
-       "estSales": 1958.74,
+       "estimates": 0,
+       "estSales": 0,
        "scheduled": "2026-11-24",
        "isLead": false,
        "cls": "wcn",
@@ -1533,16 +1533,16 @@
     "variance": 847.08,
     "waived": [
      {
-      "job": "442217265",
-      "tech": "Josh T.",
-      "type": "Appliance Hook-Up - Water",
+      "job": "442561095",
+      "tech": "Layne B.",
+      "type": "Leak - Plumbing - Water Lines",
       "fee": 49,
       "reason": null
      },
      {
-      "job": "442561095",
-      "tech": "Layne B.",
-      "type": "Leak - Plumbing - Water Lines",
+      "job": "442217265",
+      "tech": "Josh T.",
+      "type": "Appliance Hook-Up - Water",
       "fee": 49,
       "reason": null
      }
@@ -1559,21 +1559,21 @@
    "Sewer Service": {
     "actual": 1150.54,
     "projection": 145.2,
-    "jobsCompleted": 4,
+    "jobsCompleted": 3,
     "effects": [
      {
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 290.4,
-      "detail": "3 run vs 1 planned"
+      "amount": 145.2,
+      "detail": "2 run vs 1 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": 48.4,
-      "detail": "2 of 3 converted (67% vs 60% plan)"
+      "amount": 193.6,
+      "detail": "2 of 2 converted (100% vs 60% plan)"
      },
      {
       "key": "demand_ticket",
@@ -1593,7 +1593,7 @@
        {
         "job": "442494920",
         "tech": "Josh T.",
-        "type": "Sold Work - Plumbing",
+        "type": "Sold Work - Sewer Service",
         "actual": 964.54,
         "plannedAs": null
        }
@@ -1603,16 +1603,16 @@
     "cats": {
      "demand": {
       "planned": 1,
-      "ran": 3,
+      "ran": 2,
       "converted": 2,
-      "convRate": 0.6666666666666666,
+      "convRate": 1,
       "planConv": 0.6,
       "avgTicket": 93,
       "planAvg": 242,
       "revenue": 186,
       "planRev": 145.2,
       "plannedRan": 1,
-      "addedRan": 2,
+      "addedRan": 1,
       "missed": 0,
       "rescheduled": 0,
       "reclassed": 0
@@ -1627,7 +1627,7 @@
        {
         "job": "442494920",
         "tech": "Josh T.",
-        "type": "Sold Work - Plumbing",
+        "type": "Sold Work - Sewer Service",
         "actual": 964.54,
         "plannedAs": null
        }
@@ -1642,27 +1642,6 @@
     "lists": {
      "missed": [],
      "added": [
-      {
-       "job": "442494920",
-       "type": "Sold Work - Plumbing",
-       "bu": "Sewer Service",
-       "dept": "Sewer Service",
-       "tech": "Josh T.",
-       "techs": "Reese G., Josh T.",
-       "opp": true,
-       "converted": true,
-       "warranty": false,
-       "recall": false,
-       "revenue": 964.54,
-       "soldBy": "Josh T.",
-       "estimates": 1,
-       "estSales": 0,
-       "scheduled": "2026-11-24",
-       "isLead": false,
-       "cls": "sold",
-       "planned": false,
-       "plannedAs": null
-      },
       {
        "job": "442304615",
        "type": "Drain Stoppage - Main Line",
@@ -1685,42 +1664,34 @@
        "plannedAs": null
       },
       {
-       "job": "442332839",
-       "type": "Sewer Camera Video Inspection - Svc Request",
+       "job": "442494920",
+       "type": "Sold Work - Sewer Service",
        "bu": "Sewer Service",
        "dept": "Sewer Service",
        "tech": "Josh T.",
-       "techs": "Josh T., Reese G.",
+       "techs": "Reese G., Josh T.",
        "opp": true,
-       "converted": false,
+       "converted": true,
        "warranty": false,
        "recall": false,
-       "revenue": 0,
-       "soldBy": "",
+       "revenue": 964.54,
+       "soldBy": "Josh T.",
        "estimates": 1,
        "estSales": 0,
        "scheduled": "2026-11-24",
-       "isLead": true,
-       "cls": "demand",
+       "isLead": false,
+       "cls": "sold",
        "planned": false,
-       "plannedAs": "excluded: No tech assigned"
+       "plannedAs": null
       }
      ]
     },
     "variance": 1005.34,
-    "waived": [
-     {
-      "job": "442332839",
-      "tech": "Josh T.",
-      "type": "Sewer Camera Video Inspection - Svc Request",
-      "fee": 79,
-      "reason": null
-     }
-    ],
+    "waived": [],
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
-     "jobsAccounted": 4,
+     "jobsAccounted": 3,
      "sumOfJobs": 1150.54,
      "explained": 1005.34,
      "ok": true
@@ -1729,12 +1700,12 @@
    "Sewer Install": {
     "actual": 0,
     "projection": 0,
-    "jobsCompleted": 0,
+    "jobsCompleted": 1,
     "effects": [],
     "cats": {
      "lead": {
       "planned": 0,
-      "ran": 0,
+      "ran": 1,
       "revenue": 0
      },
      "sold": {
@@ -1753,14 +1724,44 @@
     },
     "lists": {
      "missed": [],
-     "added": []
+     "added": [
+      {
+       "job": "442332839",
+       "type": "Sewer Camera Video Inspection - Tech Lead",
+       "bu": "Sewer Installs",
+       "dept": "Sewer Install",
+       "tech": "Josh T.",
+       "techs": "Josh T., Reese G.",
+       "opp": true,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 1,
+       "estSales": 0,
+       "scheduled": "2026-11-24",
+       "isLead": true,
+       "cls": "lead",
+       "planned": false,
+       "plannedAs": null
+      }
+     ]
     },
     "variance": 0,
-    "waived": [],
+    "waived": [
+     {
+      "job": "442332839",
+      "tech": "Josh T.",
+      "type": "Sewer Camera Video Inspection - Tech Lead",
+      "fee": 79,
+      "reason": null
+     }
+    ],
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
-     "jobsAccounted": 0,
+     "jobsAccounted": 1,
      "sumOfJobs": 0,
      "explained": 0,
      "ok": true
@@ -1770,12 +1771,12 @@
  },
  "why": {
   "Plumbing": "Demand: Conv 89% vs 72% - Avg $937 vs $800 - Ran 9 vs 11 scheduled (1 rescheduled, 1 went to warranty/callback). SPP: Conv 50% vs 40% - Avg $1,406 vs $350 - Ran 4 vs 16 scheduled (12 rescheduled). Sold work: $2,197 vs $3,162 scheduled. 2 dispatch fees not charged ($98, 2 with no reason in notes).",
-  "Sewer Service": "Demand: Conv 67% vs 60% - Avg $93 vs $242 - Ran 3 vs 1 scheduled (2 added). Sold work: $965 vs $0 scheduled. 1 dispatch fee not charged ($79 – no reason in notes).",
-  "Sewer Install": "On plan."
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $93 vs $242 - Ran 2 vs 1 scheduled (1 added). Sold work: $965 vs $0 scheduled.",
+  "Sewer Install": "1 dispatch fee not charged ($79 – no reason in notes). Leads: Ran 1 vs 0 scheduled."
  },
  "whyLong": {
   "Plumbing": "Plumbing beat projection by $847 ($12,585 vs $11,738). Ran 9 demand calls vs 11 planned (1 rescheduled, 1 went to warranty/callback) -$1,152; converted 8 of 9 (89% vs 72%) +$1,216; average demand ticket $937 vs $800 +$1,096 — Robert's $2,672 water heater. Ran 4 SPP calls vs 16 planned (12 rescheduled) -$1,680; average SPP ticket $1,406 vs $350 +$2,113 — Derrick's $2,418 system check. $965 of scheduled sold work didn't finish (Reese's $965 sold work).",
-  "Sewer Service": "Sewer Service beat projection by $1,005 ($1,151 vs $145). Ran 3 demand calls vs 1 planned (2 added during the day) +$290; average demand ticket $93 vs $242 -$298. $965 of sold work was added after the morning board (Josh's $965).",
-  "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 0 sewer estimate visit(s) ran vs 0 scheduled."
+  "Sewer Service": "Sewer Service beat projection by $1,005 ($1,151 vs $145). Ran 2 demand calls vs 1 planned (1 added during the day); converted 2 of 2 (100% vs 60%) +$194; average demand ticket $93 vs $242 -$298. $965 of sold work was added after the morning board (Josh's $965).",
+  "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 1 sewer estimate visit(s) ran vs 0 scheduled."
  }
 }

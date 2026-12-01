@@ -1,10 +1,28 @@
 {
  "date": "2026-11-28",
- "source": "3_Daily Job Detail_Dated 11_23_26 - 11_29_26.xlsx",
- "savedAt": "2026-11-30T13:47:11.190Z",
+ "source": "0_Daily Job Detail_Dated 11_24_26 - 11_30_26.xlsx",
+ "savedAt": "2026-12-01T13:46:54.638Z",
  "total": 98,
  "firstTotal": 98,
  "jobs": [
+  {
+   "job": "442937710",
+   "type": "Water Heater Concern - Tank - Age 7+",
+   "bu": "Plumbing Demand",
+   "dept": "Plumbing",
+   "tech": "Tylor H.",
+   "techs": "Tylor H.",
+   "opp": true,
+   "converted": false,
+   "warranty": false,
+   "recall": false,
+   "revenue": 49,
+   "soldBy": "",
+   "estimates": 2,
+   "estSales": 9138.74,
+   "scheduled": "2026-11-28",
+   "isLead": false
+  },
   {
    "job": "442867296",
    "type": "Water Heater Concern - Tank - Age 0-6",
@@ -20,24 +38,6 @@
    "soldBy": "",
    "estimates": 0,
    "estSales": 0,
-   "scheduled": "2026-11-28",
-   "isLead": false
-  },
-  {
-   "job": "442937710",
-   "type": "Water Heater Concern - Tank - Age 7+",
-   "bu": "Plumbing Demand",
-   "dept": "Plumbing",
-   "tech": "Tylor H.",
-   "techs": "Tylor H.",
-   "opp": false,
-   "converted": false,
-   "warranty": false,
-   "recall": false,
-   "revenue": 49,
-   "soldBy": "",
-   "estimates": 2,
-   "estSales": 9138.74,
    "scheduled": "2026-11-28",
    "isLead": false
   }
