@@ -1,6 +1,6 @@
 {
  "date": "2026-11-25",
- "generatedAt": "2026-12-01T13:46:55.202Z",
+ "generatedAt": "2026-12-02T13:39:16.202Z",
  "plan": {
   "date": "2026-11-25",
   "capturedFrom": "1_Sold Work_Dated 11_25_26 - 11_25_26.xlsx",
@@ -612,7 +612,7 @@
  },
  "results": {
   "date": "2026-11-25",
-  "source": "0_Daily Job Detail_Dated 11_24_26 - 11_30_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 11_25_26 - 12_01_26.xlsx",
   "firstTotal": 10283.13,
   "depts": {
    "Plumbing": {
@@ -704,7 +704,7 @@
         "tech": "Nick",
         "type": "Sold Work - Plumbing",
         "planned": 448.69,
-        "later": "board:2026-12-01"
+        "later": "2026-12-01"
        }
       ]
      },
@@ -802,7 +802,7 @@
         "tech": "Nick",
         "type": "Sold Work - Plumbing",
         "planned": 448.69,
-        "later": "board:2026-12-01"
+        "later": "2026-12-01"
        }
       ],
       "added": [
@@ -893,7 +893,7 @@
        "appt": "09:00",
        "cls": "sold",
        "excluded": null,
-       "later": "board:2026-12-01"
+       "later": "2026-12-01"
       }
      ],
      "added": [
@@ -912,27 +912,6 @@
        "soldBy": "",
        "estimates": 2,
        "estSales": 650.27,
-       "scheduled": "2026-11-25",
-       "isLead": false,
-       "cls": "demand",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
-       "job": "442782122",
-       "type": "Faucet Concern",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Kevin J.",
-       "techs": "Kevin J.",
-       "opp": true,
-       "converted": false,
-       "warranty": false,
-       "recall": false,
-       "revenue": 49,
-       "soldBy": "",
-       "estimates": 0,
-       "estSales": 0,
        "scheduled": "2026-11-25",
        "isLead": false,
        "cls": "demand",
@@ -1020,6 +999,27 @@
        "scheduled": "2026-11-25",
        "isLead": false,
        "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "442782122",
+       "type": "Faucet Concern",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Kevin J.",
+       "techs": "Kevin J.",
+       "opp": true,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 49,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-11-25",
+       "isLead": false,
+       "cls": "demand",
        "planned": false,
        "plannedAs": null
       },
@@ -1270,7 +1270,7 @@
   "Sewer Install": "Leads: Ran 1 vs 0 scheduled."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $857 ($10,284 vs $11,141). Ran 9 demand calls vs 6 planned (1 rescheduled, 2 went to warranty/callback, 6 added during the day) +$1,728; converted 5 of 9 (56% vs 72%) -$1,184. Ran 8 SPP calls vs 11 planned (2 rescheduled, 1 went to warranty/callback) -$420; converted 2 of 8 (25% vs 40%) -$420. $449 of scheduled sold work didn't finish (Nick's $449 sold work, now on 12/01).",
+  "Plumbing": "Plumbing missed projection by $857 ($10,284 vs $11,141). Ran 9 demand calls vs 6 planned (1 rescheduled, 2 went to warranty/callback, 6 added during the day) +$1,728; converted 5 of 9 (56% vs 72%) -$1,184. Ran 8 SPP calls vs 11 planned (2 rescheduled, 1 went to warranty/callback) -$420; converted 2 of 8 (25% vs 40%) -$420. $449 of scheduled sold work didn't finish (Nick's $449 sold work, completed 12/01).",
   "Sewer Service": "Sewer Service missed projection by $145 ($0 vs $145). Ran 0 demand calls vs 1 planned (1 planned didn't run).",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 1 sewer estimate visit(s) ran vs 0 scheduled."
  }
