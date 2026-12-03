@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-12-02T13:39:16.221Z",
+ "generatedAt": "2026-12-03T13:46:42.306Z",
  "plan": {
   "date": "2026-12-01",
   "capturedFrom": "1_Sold Work_Dated 12_01_26 - 12_01_26.xlsx",
@@ -613,41 +613,35 @@
  },
  "results": {
   "date": "2026-12-01",
-  "source": "0_Daily Job Detail_Dated 11_25_26 - 12_01_26.xlsx",
+  "source": "5_Daily Job Detail_Dated 11_26_26 - 12_02_26.xlsx",
   "firstTotal": 10849.79,
   "depts": {
    "Plumbing": {
-    "actual": 10770.79,
+    "actual": 7369.79,
     "projection": 6584,
-    "jobsCompleted": 24,
+    "jobsCompleted": 25,
     "effects": [
      {
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 2304,
-      "detail": "13 run vs 9 planned"
+      "amount": 2880,
+      "detail": "14 run vs 9 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -1088,
-      "detail": "8 of 13 converted (62% vs 72% plan)"
+      "amount": -2464,
+      "detail": "7 of 14 converted (50% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
       "cat": "demand",
       "label": "Demand average ticket",
-      "amount": 3054.46,
-      "detail": "$1,182 avg vs $800 plan",
+      "amount": 374.46,
+      "detail": "$853 avg vs $800 plan",
       "jobs": [
-       {
-        "job": "443692200",
-        "tech": "Kevin J.",
-        "type": "Non-Repair - Plumbing",
-        "revenue": 3480
-       },
        {
         "job": "443729320",
         "tech": "Tylor H.",
@@ -660,8 +654,8 @@
       "key": "demand_fees",
       "cat": "demand",
       "label": "Fees on unconverted demand calls",
-      "amount": 221.95,
-      "detail": "3 call(s) with a dispatch/diagnostic fee"
+      "amount": 300.95,
+      "detail": "4 call(s) with a dispatch/diagnostic fee"
      },
      {
       "key": "spp_volume",
@@ -712,16 +706,16 @@
     "cats": {
      "demand": {
       "planned": 9,
-      "ran": 13,
-      "converted": 8,
-      "convRate": 0.6153846153846154,
+      "ran": 14,
+      "converted": 7,
+      "convRate": 0.5,
       "planConv": 0.72,
-      "avgTicket": 1181.8075,
+      "avgTicket": 853.4942857142858,
       "planAvg": 800,
-      "revenue": 9676.41,
+      "revenue": 6275.41,
       "planRev": 5184,
-      "plannedRan": 9,
-      "addedRan": 4,
+      "plannedRan": 8,
+      "addedRan": 6,
       "missed": 0,
       "rescheduled": 1,
       "reclassed": 0
@@ -818,24 +812,84 @@
        "appt": "13:00",
        "cls": "demand",
        "excluded": null,
-       "later": "board:2026-12-02"
+       "later": "2026-12-02"
+      },
+      {
+       "job": "443692200",
+       "type": "Non-Repair - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "status": "In Progress",
+       "techs": "Kevin J., Josh R.",
+       "tags": "Potential Member",
+       "opp": false,
+       "subtotal": 0,
+       "total": 0,
+       "soldBy": "",
+       "soldOn": "",
+       "appt": "",
+       "cls": "wcn",
+       "excluded": null,
+       "later": null
       }
      ],
      "added": [
       {
-       "job": "443874753",
-       "type": "Water Heater Concern - Tankless - Age 6-12",
+       "job": "443963688",
+       "type": "Faucet Concern",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Robert R.",
-       "techs": "Robert R.",
+       "tech": "Ethan J.",
+       "techs": "Ethan J.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 795.45,
+       "soldBy": "",
+       "estimates": 1,
+       "estSales": 795.45,
+       "scheduled": "2026-12-01",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "443476904",
+       "type": "Leak - Plumbing - Waste/Drain Lines",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Nick E.",
+       "techs": "Nick E.",
        "opp": true,
        "converted": false,
        "warranty": false,
        "recall": false,
-       "revenue": 63.95,
+       "revenue": 0,
        "soldBy": "",
-       "estimates": 3,
+       "estimates": 2,
+       "estSales": 0,
+       "scheduled": "2026-12-01",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "443554988",
+       "type": "Drain Stoppage - Interior Line",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Ethan J.",
+       "techs": "Ethan J.",
+       "opp": true,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 79,
+       "soldBy": "",
+       "estimates": 2,
        "estSales": 0,
        "scheduled": "2026-12-01",
        "isLead": false,
@@ -886,20 +940,20 @@
        "plannedAs": null
       },
       {
-       "job": "443963688",
-       "type": "Faucet Concern",
+       "job": "443874753",
+       "type": "Water Heater Concern - Tankless - Age 6-12",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Ethan J.",
-       "techs": "Ethan J.",
+       "tech": "Robert R.",
+       "techs": "Robert R.",
        "opp": true,
-       "converted": true,
+       "converted": false,
        "warranty": false,
        "recall": false,
-       "revenue": 795.45,
+       "revenue": 63.95,
        "soldBy": "",
-       "estimates": 1,
-       "estSales": 795.45,
+       "estimates": 3,
+       "estSales": 0,
        "scheduled": "2026-12-01",
        "isLead": false,
        "cls": "demand",
@@ -950,66 +1004,66 @@
       }
      ]
     },
-    "variance": 4186.79,
+    "variance": 785.79,
     "waived": [],
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
-     "jobsAccounted": 24,
-     "sumOfJobs": 10770.79,
-     "explained": 4186.79,
+     "jobsAccounted": 25,
+     "sumOfJobs": 7369.79,
+     "explained": 785.79,
      "ok": true
     }
    },
    "Sewer Service": {
-    "actual": 79,
+    "actual": 3480,
     "projection": 435.6,
-    "jobsCompleted": 2,
+    "jobsCompleted": 1,
     "effects": [
      {
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": -145.2,
-      "detail": "2 run vs 3 planned"
+      "amount": -290.4,
+      "detail": "1 run vs 3 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -290.4,
-      "detail": "0 of 2 converted (0% vs 60% plan)"
+      "amount": 96.8,
+      "detail": "1 of 1 converted (100% vs 60% plan)"
      },
      {
       "key": "demand_ticket",
       "cat": "demand",
       "label": "Demand average ticket",
-      "amount": 0,
-      "detail": "— avg vs $242 plan",
-      "jobs": []
-     },
-     {
-      "key": "demand_fees",
-      "cat": "demand",
-      "label": "Fees on unconverted demand calls",
-      "amount": 79,
-      "detail": "1 call(s) with a dispatch/diagnostic fee"
+      "amount": 3238,
+      "detail": "$3,480 avg vs $242 plan",
+      "jobs": [
+       {
+        "job": "443692200",
+        "tech": "Kevin J.",
+        "type": "Drain Stoppage - Main Line",
+        "revenue": 3480
+       }
+      ]
      }
     ],
     "cats": {
      "demand": {
       "planned": 3,
-      "ran": 2,
-      "converted": 0,
-      "convRate": 0,
+      "ran": 1,
+      "converted": 1,
+      "convRate": 1,
       "planConv": 0.6,
-      "avgTicket": null,
+      "avgTicket": 3480,
       "planAvg": 242,
-      "revenue": 79,
+      "revenue": 3480,
       "planRev": 435.6,
-      "plannedRan": 2,
-      "addedRan": 0,
-      "missed": 0,
+      "plannedRan": 0,
+      "addedRan": 1,
+      "missed": 2,
       "rescheduled": 1,
       "reclassed": 0
      },
@@ -1046,18 +1100,76 @@
        "cls": "demand",
        "excluded": null,
        "later": "board:2026-12-02"
+      },
+      {
+       "job": "443554988",
+       "type": "Drain Stoppage - Main Line",
+       "bu": "Sewer Service",
+       "dept": "Sewer Service",
+       "status": "Scheduled",
+       "techs": "Ethan J.",
+       "tags": "DEM, EMERG, Potential Member, TGL OPP",
+       "opp": true,
+       "subtotal": 0,
+       "total": 0,
+       "soldBy": "",
+       "soldOn": "",
+       "appt": "09:22",
+       "cls": "demand",
+       "excluded": null,
+       "later": null
+      },
+      {
+       "job": "443476904",
+       "type": "Drain Stoppage - Main Line",
+       "bu": "Sewer Service",
+       "dept": "Sewer Service",
+       "status": "Scheduled",
+       "techs": "Ethan J.",
+       "tags": "DEM, EMERG, Potential Member, TECH SPEC, TGL OPP",
+       "opp": true,
+       "subtotal": 0,
+       "total": 0,
+       "soldBy": "",
+       "soldOn": "",
+       "appt": "10:52",
+       "cls": "demand",
+       "excluded": null,
+       "later": null
       }
      ],
-     "added": []
+     "added": [
+      {
+       "job": "443692200",
+       "type": "Drain Stoppage - Main Line",
+       "bu": "Sewer Service",
+       "dept": "Sewer Service",
+       "tech": "Kevin J.",
+       "techs": "Kevin J., Josh R., Reese G., Ben C.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 3480,
+       "soldBy": "",
+       "estimates": 1,
+       "estSales": 3480,
+       "scheduled": "2026-12-01",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      }
+     ]
     },
-    "variance": -356.6,
+    "variance": 3044.4,
     "waived": [],
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
-     "jobsAccounted": 2,
-     "sumOfJobs": 79,
-     "explained": -356.6,
+     "jobsAccounted": 1,
+     "sumOfJobs": 3480,
+     "explained": 3044.4,
      "ok": true
     }
    },
@@ -1104,13 +1216,13 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 62% vs 72% - Avg $1,182 vs $800 - Ran 13 vs 9 scheduled (1 rescheduled, 4 added). SPP: Conv 13% vs 40% - Avg $576 vs $350 - Ran 8 vs 10 scheduled (2 rescheduled).",
-  "Sewer Service": "Demand: Conv 0% vs 60% - Ran 2 vs 3 scheduled (1 rescheduled).",
+  "Plumbing": "Demand: Conv 50% vs 72% - Avg $853 vs $800 - Ran 14 vs 9 scheduled (1 rescheduled, 6 added). SPP: Conv 13% vs 40% - Avg $576 vs $350 - Ran 8 vs 10 scheduled (2 rescheduled).",
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $3,480 vs $242 - Ran 1 vs 3 scheduled (1 rescheduled, 2 didn't run, 1 added).",
   "Sewer Install": "Leads: Ran 1 vs 1 scheduled."
  },
  "whyLong": {
-  "Plumbing": "Plumbing beat projection by $4,187 ($10,771 vs $6,584). Ran 13 demand calls vs 9 planned (1 rescheduled, 4 added during the day) +$2,304; converted 8 of 13 (62% vs 72%) -$1,088; average demand ticket $1,182 vs $800 +$3,054 — Kevin's $3,480 non-repair, Tylor's $2,611 water heater. Ran 8 SPP calls vs 10 planned (2 rescheduled) -$280; converted 1 of 8 (13% vs 40%) -$770; average SPP ticket $576 vs $350 +$226. $449 of sold work was added after the morning board (Nick's $449). $292 in dispatch fees on unconverted calls.",
-  "Sewer Service": "Sewer Service missed projection by $357 ($79 vs $436). Ran 2 demand calls vs 3 planned (1 rescheduled); converted 0 of 2 (0% vs 60%) -$290.",
+  "Plumbing": "Plumbing beat projection by $786 ($7,370 vs $6,584). Ran 14 demand calls vs 9 planned (1 rescheduled, 6 added during the day) +$2,880; converted 7 of 14 (50% vs 72%) -$2,464; average demand ticket $853 vs $800 +$374 — Tylor's $2,611 water heater. Ran 8 SPP calls vs 10 planned (2 rescheduled) -$280; converted 1 of 8 (13% vs 40%) -$770; average SPP ticket $576 vs $350 +$226. $449 of sold work was added after the morning board (Nick's $449). $371 in dispatch fees on unconverted calls.",
+  "Sewer Service": "Sewer Service beat projection by $3,044 ($3,480 vs $436). Ran 1 demand calls vs 3 planned (1 rescheduled, 2 planned didn't run, 1 added during the day) -$290; average demand ticket $3,480 vs $242 +$3,238 — Kevin's $3,480 drain stoppage.",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 1 sewer estimate visit(s) ran vs 1 scheduled."
  }
 }
