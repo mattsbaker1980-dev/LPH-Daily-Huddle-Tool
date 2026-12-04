@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T13:46:24.083Z",
+ "generatedAt": "2026-12-04T13:59:28.071Z",
  "plan": {
   "date": "2026-12-04",
   "capturedFrom": "0_Sold Work_Dated 12_04_26 - 12_04_26.xlsx",
@@ -447,7 +447,7 @@
       "soldOn": "",
       "appt": "",
       "cls": "sold",
-      "excluded": "Multi-day — counted on 11/24"
+      "excluded": null
      },
      {
       "job": "444501311",
@@ -481,7 +481,7 @@
       "soldOn": "2026-11-28",
       "appt": "",
       "cls": "sold",
-      "excluded": "Multi-day — counted on 12/01"
+      "excluded": null
      },
      {
       "job": "444092676",
@@ -498,7 +498,7 @@
       "soldOn": "2026-12-02",
       "appt": "",
       "cls": "sold",
-      "excluded": "Multi-day — counted on 12/03"
+      "excluded": null
      },
      {
       "job": "444444460",
@@ -523,12 +523,12 @@
     "wcn": 0,
     "wcnDemand": 0,
     "wcnSpp": 0,
-    "soldJobs": 1,
-    "soldTotal": 2302.32,
+    "soldJobs": 4,
+    "soldTotal": 21156.56,
     "leads": 0,
     "demandRev": 5184,
     "sppRev": 1400,
-    "projection": 8886.32
+    "projection": 27740.56
    },
    "Sewer Service": {
     "jobs": [

@@ -1,6 +1,6 @@
 {
  "date": "2026-11-24",
- "generatedAt": "2026-12-04T13:46:24.042Z",
+ "generatedAt": "2026-12-04T13:59:28.012Z",
  "plan": {
   "date": "2026-11-24",
   "capturedFrom": "0_Sold Work_Dated 11_24_26 - 11_24_26.xlsx",
@@ -634,7 +634,7 @@
       "soldOn": "",
       "appt": "",
       "cls": "sold",
-      "excluded": "Multi-day — counted on 11/17"
+      "excluded": "Multi-day — counted on 11/20"
      },
      {
       "job": "439615986",
@@ -951,7 +951,7 @@
         "tech": "Tylor H.",
         "type": "Warranty Repair - Plumbing",
         "actual": 0,
-        "plannedAs": "excluded: Multi-day — counted on 11/17"
+        "plannedAs": "excluded: Multi-day — counted on 11/20"
        }
       ]
      }
@@ -1034,7 +1034,7 @@
         "tech": "Tylor H.",
         "type": "Warranty Repair - Plumbing",
         "actual": 0,
-        "plannedAs": "excluded: Multi-day — counted on 11/17"
+        "plannedAs": "excluded: Multi-day — counted on 11/20"
        }
       ]
      },
@@ -1358,7 +1358,7 @@
        "isLead": false,
        "cls": "sold",
        "planned": false,
-       "plannedAs": "excluded: Multi-day — counted on 11/17"
+       "plannedAs": "excluded: Multi-day — counted on 11/20"
       },
       {
        "job": "442520287",

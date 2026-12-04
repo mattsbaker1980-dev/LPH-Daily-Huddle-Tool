@@ -1,6 +1,6 @@
 {
  "date": "2026-11-25",
- "generatedAt": "2026-12-04T13:46:24.053Z",
+ "generatedAt": "2026-12-04T13:59:28.022Z",
  "plan": {
   "date": "2026-11-25",
   "capturedFrom": "1_Sold Work_Dated 11_25_26 - 11_25_26.xlsx",
@@ -481,7 +481,7 @@
       "soldOn": "2026-11-23",
       "appt": "",
       "cls": "sold",
-      "excluded": "Multi-day — counted on 11/24"
+      "excluded": null
      },
      {
       "job": "442183911",
@@ -557,12 +557,12 @@
     "wcn": 0,
     "wcnDemand": 0,
     "wcnSpp": 0,
-    "soldJobs": 5,
-    "soldTotal": 6145.07,
+    "soldJobs": 6,
+    "soldTotal": 6563.57,
     "leads": 0,
     "demandRev": 3456,
     "sppRev": 1540,
-    "projection": 11141.07
+    "projection": 11559.57
    },
    "Sewer Service": {
     "jobs": [
@@ -617,7 +617,7 @@
   "depts": {
    "Plumbing": {
     "actual": 10284.49,
-    "projection": 11141.07,
+    "projection": 11559.57,
     "jobsCompleted": 27,
     "effects": [
      {
@@ -689,8 +689,8 @@
       "key": "sold_diff",
       "cat": "sold",
       "label": "Planned sold work billed differently than scheduled",
-      "amount": -18.07,
-      "detail": "Robert $343 vs $361"
+      "amount": -436.57,
+      "detail": "Robert $343 vs $361; Tylor $0 vs $419"
      },
      {
       "key": "sold_missed",
@@ -705,22 +705,6 @@
         "type": "Sold Work - Plumbing",
         "planned": 448.69,
         "later": "2026-12-01"
-       }
-      ]
-     },
-     {
-      "key": "sold_added",
-      "cat": "sold",
-      "label": "Sold work completed that was not on the morning board",
-      "amount": 0,
-      "detail": "Tylor $0",
-      "jobs": [
-       {
-        "job": "442184738",
-        "tech": "Tylor H.",
-        "type": "Sold Work - Plumbing",
-        "actual": 0,
-        "plannedAs": "excluded: Multi-day — counted on 11/24"
        }
       ]
      }
@@ -759,8 +743,8 @@
       "reclassed": 1
      },
      "sold": {
-      "planned": 6145.07,
-      "plannedJobs": 5,
+      "planned": 6563.57,
+      "plannedJobs": 6,
       "actual": 5678.31,
       "done": [
        {
@@ -794,6 +778,14 @@
         "planned": 361.31,
         "actual": 343.24,
         "diff": -18.07
+       },
+       {
+        "job": "442184738",
+        "tech": "Tylor H.",
+        "type": "Sold Work - Plumbing",
+        "planned": 418.5,
+        "actual": 0,
+        "diff": -418.5
        }
       ],
       "missed": [
@@ -805,15 +797,7 @@
         "later": "2026-12-01"
        }
       ],
-      "added": [
-       {
-        "job": "442184738",
-        "tech": "Tylor H.",
-        "type": "Sold Work - Plumbing",
-        "actual": 0,
-        "plannedAs": "excluded: Multi-day — counted on 11/24"
-       }
-      ]
+      "added": []
      },
      "wcn": {
       "planned": 0,
@@ -1064,31 +1048,10 @@
        "cls": "demand",
        "planned": false,
        "plannedAs": null
-      },
-      {
-       "job": "442184738",
-       "type": "Sold Work - Plumbing",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Tylor H.",
-       "techs": "Tylor H.",
-       "opp": false,
-       "converted": false,
-       "warranty": false,
-       "recall": false,
-       "revenue": 0,
-       "soldBy": "Tylor H.",
-       "estimates": 1,
-       "estSales": 2246.79,
-       "scheduled": "2026-11-25",
-       "isLead": false,
-       "cls": "sold",
-       "planned": false,
-       "plannedAs": "excluded: Multi-day — counted on 11/24"
       }
      ]
     },
-    "variance": -856.58,
+    "variance": -1275.08,
     "waived": [
      {
       "job": "442499099",
@@ -1103,7 +1066,7 @@
     "check": {
      "jobsAccounted": 27,
      "sumOfJobs": 10284.49,
-     "explained": -856.58,
+     "explained": -1275.08,
      "ok": true
     }
    },
@@ -1265,12 +1228,12 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 56% vs 72% - Avg $822 vs $800 - Ran 9 vs 6 scheduled (1 rescheduled, 2 went to warranty/callback, 6 added). SPP: Conv 25% vs 40% - Avg $189 vs $350 - Ran 8 vs 11 scheduled (2 rescheduled, 1 went to warranty/callback). 1 dispatch fee not charged ($79 – no reason in notes).",
+  "Plumbing": "Demand: Conv 56% vs 72% - Avg $822 vs $800 - Ran 9 vs 6 scheduled (1 rescheduled, 2 went to warranty/callback, 6 added). SPP: Conv 25% vs 40% - Avg $189 vs $350 - Ran 8 vs 11 scheduled (2 rescheduled, 1 went to warranty/callback). Sold work: $5,678 vs $6,564 scheduled. 1 dispatch fee not charged ($79 – no reason in notes).",
   "Sewer Service": "Demand: Ran 0 vs 1 scheduled (1 didn't run).",
   "Sewer Install": "Leads: Ran 1 vs 0 scheduled."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $857 ($10,284 vs $11,141). Ran 9 demand calls vs 6 planned (1 rescheduled, 2 went to warranty/callback, 6 added during the day) +$1,728; converted 5 of 9 (56% vs 72%) -$1,184. Ran 8 SPP calls vs 11 planned (2 rescheduled, 1 went to warranty/callback) -$420; converted 2 of 8 (25% vs 40%) -$420. $449 of scheduled sold work didn't finish (Nick's $449 sold work, completed 12/01).",
+  "Plumbing": "Plumbing missed projection by $1,275 ($10,284 vs $11,560). Ran 9 demand calls vs 6 planned (1 rescheduled, 2 went to warranty/callback, 6 added during the day) +$1,728; converted 5 of 9 (56% vs 72%) -$1,184. Ran 8 SPP calls vs 11 planned (2 rescheduled, 1 went to warranty/callback) -$420; converted 2 of 8 (25% vs 40%) -$420. $449 of scheduled sold work didn't finish (Nick's $449 sold work, completed 12/01); scheduled sold work billed -$437 vs the estimate.",
   "Sewer Service": "Sewer Service missed projection by $145 ($0 vs $145). Ran 0 demand calls vs 1 planned (1 planned didn't run).",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 1 sewer estimate visit(s) ran vs 0 scheduled."
  }
