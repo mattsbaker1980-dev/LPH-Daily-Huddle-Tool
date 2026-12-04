@@ -180,7 +180,12 @@ function priorSoldDates(repo, date, job) {
     if (d >= date) break;
     const b = readJSON(path.join(repo, 'data/board', d + '.json'), null);
     const hit = b && b.jobs.find((x) => x.job === job && (/SLD WRK/i.test(x.tags) || /^sold work/i.test(x.type)) && !/cancel|hold/i.test(x.status));
-    if (hit) out.push({ date: d, status: hit.status });
+    if (!hit) continue;
+    // only a day where the job was really counted (12/4 fix: 5 PM placeholders / no-tech rows on an earlier board were never counted,
+    // so they must not make today's first real day look like a continuation)
+    const c = classifyBoard({ Tags: hit.tags, 'Job Type': hit.type, Status: hit.status, 'Assigned Technicians': hit.techs, 'Upcoming Appt Start Time': hit.appt, Opportunity: hit.opp, 'Business Unit': hit.bu }, hit.dept);
+    if (c.excluded) continue;
+    out.push({ date: d, status: hit.status });
   }
   return out;
 }
