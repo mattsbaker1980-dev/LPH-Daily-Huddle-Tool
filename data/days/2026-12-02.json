@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generatedAt": "2026-12-04T13:59:28.052Z",
+ "generatedAt": "2026-12-07T13:46:29.765Z",
  "plan": {
   "date": "2026-12-02",
   "capturedFrom": "1_Sold Work_Dated 12_02_26 - 12_02_26.xlsx",
@@ -681,7 +681,7 @@
  },
  "results": {
   "date": "2026-12-02",
-  "source": "5_Daily Job Detail_Dated 11_27_26 - 12_03_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 11_30_26 - 12_06_26.xlsx",
   "firstTotal": 8487.01,
   "depts": {
    "Plumbing": {
@@ -956,6 +956,27 @@
      ],
      "added": [
       {
+       "job": "444116015",
+       "type": "Sold Work - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Kevin J.",
+       "techs": "Kevin J.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 632.83,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-12-02",
+       "isLead": false,
+       "cls": "sold",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
        "job": "444116068",
        "type": "Leak - Plumbing - Water Lines",
        "bu": "Plumbing Demand",
@@ -998,27 +1019,6 @@
        "plannedAs": null
       },
       {
-       "job": "444115379",
-       "type": "Faucet Concern",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Nick E.",
-       "techs": "Nick E.",
-       "opp": true,
-       "converted": true,
-       "warranty": false,
-       "recall": false,
-       "revenue": 675.48,
-       "soldBy": "",
-       "estimates": 1,
-       "estSales": 725.48,
-       "scheduled": "2026-12-02",
-       "isLead": false,
-       "cls": "demand",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
        "job": "444103087",
        "type": "Water Heater Concern - Tank - Age 0-6",
        "bu": "Plumbing Demand",
@@ -1040,27 +1040,6 @@
        "plannedAs": null
       },
       {
-       "job": "444116015",
-       "type": "Sold Work - Plumbing",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Kevin J.",
-       "techs": "Kevin J.",
-       "opp": true,
-       "converted": true,
-       "warranty": false,
-       "recall": false,
-       "revenue": 632.83,
-       "soldBy": "",
-       "estimates": 0,
-       "estSales": 0,
-       "scheduled": "2026-12-02",
-       "isLead": false,
-       "cls": "sold",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
        "job": "444116460",
        "type": "Non-Repair - Plumbing",
        "bu": "Plumbing Demand",
@@ -1078,6 +1057,27 @@
        "scheduled": "2026-12-02",
        "isLead": false,
        "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "444115379",
+       "type": "Faucet Concern",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Nick E.",
+       "techs": "Nick E.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 675.48,
+       "soldBy": "",
+       "estimates": 1,
+       "estSales": 725.48,
+       "scheduled": "2026-12-02",
+       "isLead": false,
+       "cls": "demand",
        "planned": false,
        "plannedAs": null
       }

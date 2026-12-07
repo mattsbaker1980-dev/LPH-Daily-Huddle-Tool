@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-05",
+ "source": "0_Daily Job Detail_Dated 11_30_26 - 12_06_26.xlsx",
+ "savedAt": "2026-12-07T13:46:29.491Z",
+ "total": 0,
+ "firstTotal": 0,
+ "jobs": [
+  {
+   "job": "444817723",
+   "type": "Water Heater Concern - Tank - Age 7+",
+   "bu": "Plumbing Demand",
+   "dept": "Plumbing",
+   "tech": "Robert R.",
+   "techs": "Robert R.",
+   "opp": false,
+   "converted": false,
+   "warranty": false,
+   "recall": false,
+   "revenue": 0,
+   "soldBy": "",
+   "estimates": 2,
+   "estSales": 3412.62,
+   "scheduled": "2026-12-05",
+   "isLead": false
+  },
+  {
+   "job": "444883624",
+   "type": "Pressure Reducing Valve/PRV Concern",
+   "bu": "Plumbing Demand",
+   "dept": "Plumbing",
+   "tech": "Robert R.",
+   "techs": "Robert R.",
+   "opp": false,
+   "converted": false,
+   "warranty": false,
+   "recall": true,
+   "revenue": 0,
+   "soldBy": "",
+   "estimates": 0,
+   "estSales": 0,
+   "scheduled": "2026-12-05",
+   "isLead": false
+  }
+ ]
+}
