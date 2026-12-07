@@ -1,6 +1,6 @@
 {
  "date": "2026-11-04",
- "generatedAt": "2026-12-07T13:46:29.621Z",
+ "generatedAt": "2026-12-07T14:12:41.073Z",
  "plan": {
   "date": "2026-11-04",
   "capturedFrom": "8_Sold Work_Dated 11_04_26 - 11_04_26.xlsx",
@@ -573,22 +573,22 @@
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 1152,
-      "detail": "10 run vs 8 planned"
+      "amount": 1728,
+      "detail": "11 run vs 8 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -160,
-      "detail": "7 of 10 converted (70% vs 72% plan)"
+      "amount": 64,
+      "detail": "8 of 11 converted (73% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
       "cat": "demand",
       "label": "Demand average ticket",
-      "amount": 11400.52,
-      "detail": "$2,429 avg vs $800 plan",
+      "amount": 10600.52,
+      "detail": "$2,125 avg vs $800 plan",
       "jobs": [
        {
         "job": "437326277",
@@ -657,16 +657,16 @@
     "cats": {
      "demand": {
       "planned": 8,
-      "ran": 10,
-      "converted": 7,
-      "convRate": 0.7,
+      "ran": 11,
+      "converted": 8,
+      "convRate": 0.7272727272727273,
       "planConv": 0.72,
-      "avgTicket": 2428.6457142857143,
+      "avgTicket": 2125.065,
       "planAvg": 800,
       "revenue": 17049.52,
       "planRev": 4608,
       "plannedRan": 6,
-      "addedRan": 4,
+      "addedRan": 5,
       "missed": 1,
       "rescheduled": 0,
       "reclassed": 1
@@ -714,7 +714,7 @@
      },
      "wcn": {
       "planned": 2,
-      "ran": 5,
+      "ran": 4,
       "revenue": 0
      }
     },
@@ -937,7 +937,7 @@
        "tech": "Tylor H.",
        "techs": "Tylor H.",
        "opp": false,
-       "converted": false,
+       "converted": true,
        "warranty": false,
        "recall": false,
        "revenue": 0,
@@ -946,7 +946,7 @@
        "estSales": 2700.18,
        "scheduled": "2026-11-04",
        "isLead": false,
-       "cls": "wcn",
+       "cls": "demand",
        "planned": false,
        "plannedAs": null
       },
@@ -1180,12 +1180,12 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 70% vs 72% - Avg $2,429 vs $800 - Ran 10 vs 8 scheduled (1 didn't run, 1 went to warranty/callback, 4 added). SPP: Conv 40% vs 40% - Avg $2,684 vs $350 - Ran 5 vs 12 scheduled (7 rescheduled). 1 dispatch fee not charged ($79 – no reason in notes).",
+  "Plumbing": "Demand: Conv 73% vs 72% - Avg $2,125 vs $800 - Ran 11 vs 8 scheduled (1 didn't run, 1 went to warranty/callback, 5 added). SPP: Conv 40% vs 40% - Avg $2,684 vs $350 - Ran 5 vs 12 scheduled (7 rescheduled). 1 dispatch fee not charged ($79 – no reason in notes).",
   "Sewer Service": "Demand: Conv 100% vs 60% - Avg $466 vs $242 - Ran 2 vs 0 scheduled (2 added).",
   "Sewer Install": "Leads: Ran 1 vs 2 scheduled."
  },
  "whyLong": {
-  "Plumbing": "Plumbing beat projection by $16,080 ($25,542 vs $9,461). Ran 10 demand calls vs 8 planned (1 planned didn't run, 1 went to warranty/callback, 4 added during the day) +$1,152; average demand ticket $2,429 vs $800 +$11,401 — Ethan's $7,839 water heater, Derrick's $4,306 water heater, Robert's $3,637 water heater. Ran 5 SPP calls vs 12 planned (7 rescheduled) -$980; average SPP ticket $2,684 vs $350 +$4,669 — Layne's $5,230 system check.",
+  "Plumbing": "Plumbing beat projection by $16,080 ($25,542 vs $9,461). Ran 11 demand calls vs 8 planned (1 planned didn't run, 1 went to warranty/callback, 5 added during the day) +$1,728; average demand ticket $2,125 vs $800 +$10,601 — Ethan's $7,839 water heater, Derrick's $4,306 water heater, Robert's $3,637 water heater. Ran 5 SPP calls vs 12 planned (7 rescheduled) -$980; average SPP ticket $2,684 vs $350 +$4,669 — Layne's $5,230 system check.",
   "Sewer Service": "Sewer Service beat projection by $932 ($932 vs $0). Ran 2 demand calls vs 0 planned (2 added during the day) +$290; converted 2 of 2 (100% vs 60%) +$194; average demand ticket $466 vs $242 +$448 — Nick's $839 sewer camera video inspection.",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 1 sewer estimate visit(s) ran vs 2 scheduled."
  }

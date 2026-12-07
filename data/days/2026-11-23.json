@@ -1,6 +1,6 @@
 {
  "date": "2026-11-23",
- "generatedAt": "2026-12-07T13:46:29.724Z",
+ "generatedAt": "2026-12-07T14:12:41.181Z",
  "plan": {
   "date": "2026-11-23",
   "capturedFrom": "0_Sold Work_Dated 11_23_26 - 11_23_26.xlsx",
@@ -631,44 +631,44 @@
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -1088,
-      "detail": "8 of 13 converted (62% vs 72% plan)"
+      "amount": -288,
+      "detail": "9 of 13 converted (69% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
       "cat": "demand",
       "label": "Demand average ticket",
-      "amount": -2790.99,
-      "detail": "$451 avg vs $800 plan",
+      "amount": -3511.99,
+      "detail": "$410 avg vs $800 plan",
       "jobs": []
      },
      {
       "key": "demand_fees",
       "cat": "demand",
       "label": "Fees on unconverted demand calls",
-      "amount": 286,
-      "detail": "4 call(s) with a dispatch/diagnostic fee"
+      "amount": 207,
+      "detail": "3 call(s) with a dispatch/diagnostic fee"
      },
      {
       "key": "spp_volume",
       "cat": "spp",
       "label": "SPP calls run vs plan",
-      "amount": -560,
-      "detail": "9 run vs 13 planned"
+      "amount": -420,
+      "detail": "10 run vs 13 planned"
      },
      {
       "key": "spp_conversion",
       "cat": "spp",
       "label": "SPP conversion",
-      "amount": -210,
-      "detail": "3 of 9 converted (33% vs 40% plan)"
+      "amount": 0,
+      "detail": "4 of 10 converted (40% vs 40% plan)"
      },
      {
       "key": "spp_ticket",
       "cat": "spp",
       "label": "SPP average ticket",
-      "amount": 40.99,
-      "detail": "$364 avg vs $350 plan",
+      "amount": -309.01,
+      "detail": "$273 avg vs $350 plan",
       "jobs": []
      },
      {
@@ -692,10 +692,10 @@
      "demand": {
       "planned": 7,
       "ran": 13,
-      "converted": 8,
-      "convRate": 0.6153846153846154,
+      "converted": 9,
+      "convRate": 0.6923076923076923,
       "planConv": 0.72,
-      "avgTicket": 451.12625,
+      "avgTicket": 409.7788888888889,
       "planAvg": 800,
       "revenue": 3895.01,
       "planRev": 4032,
@@ -707,19 +707,19 @@
      },
      "spp": {
       "planned": 13,
-      "ran": 9,
-      "converted": 3,
-      "convRate": 0.3333333333333333,
+      "ran": 10,
+      "converted": 4,
+      "convRate": 0.4,
       "planConv": 0.4,
-      "avgTicket": 363.6633333333334,
+      "avgTicket": 272.74750000000006,
       "planAvg": 350,
       "revenue": 1090.99,
       "planRev": 1820,
-      "plannedRan": 9,
+      "plannedRan": 10,
       "addedRan": 0,
       "missed": 0,
       "rescheduled": 3,
-      "reclassed": 1
+      "reclassed": 0
      },
      "sold": {
       "planned": 1220.52,
@@ -756,7 +756,7 @@
      },
      "wcn": {
       "planned": 4,
-      "ran": 7,
+      "ran": 6,
       "revenue": 0
      }
     },
@@ -1048,7 +1048,7 @@
        "tech": "Tylor H.",
        "techs": "Tylor H.",
        "opp": true,
-       "converted": false,
+       "converted": true,
        "warranty": false,
        "recall": false,
        "revenue": 79,
@@ -1274,12 +1274,12 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 62% vs 72% - Avg $451 vs $800 - Ran 13 vs 7 scheduled (6 added). SPP: Conv 33% vs 40% - Avg $364 vs $350 - Ran 9 vs 13 scheduled (3 rescheduled, 1 went to warranty/callback). Sold work: $502 vs $1,221 scheduled.",
+  "Plumbing": "Demand: Conv 69% vs 72% - Avg $410 vs $800 - Ran 13 vs 7 scheduled (6 added). SPP: Conv 40% vs 40% - Avg $273 vs $350 - Ran 10 vs 13 scheduled (3 rescheduled). Sold work: $502 vs $1,221 scheduled.",
   "Sewer Service": "Demand: Conv 100% vs 60% - Avg $286 vs $242 - Ran 2 vs 1 scheduled (1 didn't run, 2 added).",
   "Sewer Install": "On plan."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $1,585 ($5,488 vs $7,073). Ran 13 demand calls vs 7 planned (6 added during the day) +$3,456; converted 8 of 13 (62% vs 72%) -$1,088; average demand ticket $451 vs $800 -$2,791. Ran 9 SPP calls vs 13 planned (3 rescheduled, 1 went to warranty/callback) -$560. $719 of scheduled sold work didn't finish (Derrick's $719 sold work, now on 11/24). $286 in dispatch fees on unconverted calls.",
+  "Plumbing": "Plumbing missed projection by $1,585 ($5,488 vs $7,073). Ran 13 demand calls vs 7 planned (6 added during the day) +$3,456; converted 9 of 13 (69% vs 72%) -$288; average demand ticket $410 vs $800 -$3,512. Ran 10 SPP calls vs 13 planned (3 rescheduled) -$420; average SPP ticket $273 vs $350 -$309. $719 of scheduled sold work didn't finish (Derrick's $719 sold work, now on 11/24).",
   "Sewer Service": "Sewer Service beat projection by $426 ($571 vs $145). Ran 2 demand calls vs 1 planned (1 planned didn't run, 2 added during the day); converted 2 of 2 (100% vs 60%) +$194.",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 0 sewer estimate visit(s) ran vs 0 scheduled."
  }

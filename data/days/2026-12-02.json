@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generatedAt": "2026-12-07T13:46:29.765Z",
+ "generatedAt": "2026-12-07T14:12:41.234Z",
  "plan": {
   "date": "2026-12-02",
   "capturedFrom": "1_Sold Work_Dated 12_02_26 - 12_02_26.xlsx",
@@ -693,22 +693,22 @@
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 1152,
-      "detail": "13 run vs 11 planned"
+      "amount": 2304,
+      "detail": "15 run vs 11 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -1088,
-      "detail": "8 of 13 converted (62% vs 72% plan)"
+      "amount": -640,
+      "detail": "10 of 15 converted (67% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
       "cat": "demand",
       "label": "Demand average ticket",
-      "amount": 175.61,
-      "detail": "$822 avg vs $800 plan",
+      "amount": -1424.39,
+      "detail": "$658 avg vs $800 plan",
       "jobs": [
        {
         "job": "443712731",
@@ -774,19 +774,19 @@
     "cats": {
      "demand": {
       "planned": 11,
-      "ran": 13,
-      "converted": 8,
-      "convRate": 0.6153846153846154,
+      "ran": 15,
+      "converted": 10,
+      "convRate": 0.6666666666666666,
       "planConv": 0.72,
-      "avgTicket": 821.9512500000001,
+      "avgTicket": 657.561,
       "planAvg": 800,
       "revenue": 6673.61,
       "planRev": 6336,
-      "plannedRan": 10,
-      "addedRan": 3,
+      "plannedRan": 11,
+      "addedRan": 4,
       "missed": 0,
       "rescheduled": 0,
-      "reclassed": 1
+      "reclassed": 0
      },
      "spp": {
       "planned": 14,
@@ -839,7 +839,7 @@
      },
      "wcn": {
       "planned": 0,
-      "ran": 3,
+      "ran": 1,
       "revenue": 0
      }
     },
@@ -984,7 +984,7 @@
        "tech": "Nick E.",
        "techs": "Nick E.",
        "opp": false,
-       "converted": false,
+       "converted": true,
        "warranty": false,
        "recall": false,
        "revenue": 0,
@@ -993,7 +993,7 @@
        "estSales": 9460,
        "scheduled": "2026-12-02",
        "isLead": false,
-       "cls": "wcn",
+       "cls": "demand",
        "planned": false,
        "plannedAs": null
       },
@@ -1203,7 +1203,7 @@
     "cats": {
      "lead": {
       "planned": 1,
-      "ran": 0,
+      "ran": 1,
       "revenue": 0
      },
      "sold": {
@@ -1216,7 +1216,7 @@
      },
      "wcn": {
       "planned": 0,
-      "ran": 1,
+      "ran": 0,
       "revenue": 0
      }
     },
@@ -1246,13 +1246,13 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 62% vs 72% - Avg $822 vs $800 - Ran 13 vs 11 scheduled (1 went to warranty/callback, 3 added). SPP: Conv 0% vs 40% - Ran 8 vs 14 scheduled (6 rescheduled). Sold work: $1,813 vs $1,231 scheduled. 1 dispatch fee not charged ($79 – no reason in notes).",
+  "Plumbing": "Demand: Conv 67% vs 72% - Avg $658 vs $800 - Ran 15 vs 11 scheduled (4 added). SPP: Conv 0% vs 40% - Ran 8 vs 14 scheduled (6 rescheduled). Sold work: $1,813 vs $1,231 scheduled. 1 dispatch fee not charged ($79 – no reason in notes).",
   "Sewer Service": "Demand: Ran 0 vs 1 scheduled (1 didn't run).",
-  "Sewer Install": "1 dispatch fee not charged ($79 – no reason in notes). Leads: Ran 0 vs 1 scheduled."
+  "Sewer Install": "1 dispatch fee not charged ($79 – no reason in notes). Leads: Ran 1 vs 1 scheduled."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $1,040 ($8,487 vs $9,527). Ran 13 demand calls vs 11 planned (1 went to warranty/callback, 3 added during the day) +$1,152; converted 8 of 13 (62% vs 72%) -$1,088. Ran 8 SPP calls vs 14 planned (6 rescheduled) -$840; converted 0 of 8 (0% vs 40%) -$1,120. $633 of sold work was added after the morning board (Kevin's $633).",
+  "Plumbing": "Plumbing missed projection by $1,040 ($8,487 vs $9,527). Ran 15 demand calls vs 11 planned (4 added during the day) +$2,304; converted 10 of 15 (67% vs 72%) -$640; average demand ticket $658 vs $800 -$1,424. Ran 8 SPP calls vs 14 planned (6 rescheduled) -$840; converted 0 of 8 (0% vs 40%) -$1,120. $633 of sold work was added after the morning board (Kevin's $633).",
   "Sewer Service": "Sewer Service missed projection by $145 ($0 vs $145). Ran 0 demand calls vs 1 planned (1 planned didn't run).",
-  "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 0 sewer estimate visit(s) ran vs 1 scheduled."
+  "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 1 sewer estimate visit(s) ran vs 1 scheduled."
  }
 }
