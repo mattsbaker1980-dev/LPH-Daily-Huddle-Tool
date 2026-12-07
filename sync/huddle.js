@@ -244,7 +244,14 @@ function jobNotes(repo, date, job) {
   const jobs = _notes[m]; if (!jobs) return null;
   const j = jobs[job] || Object.values(jobs).find((x) => x.jobNumber === job);
   if (!j) return null;
-  return { booking: str((j.materials || {}).bookingNotes), writeUp: (j.invoices || []).map((i) => str(i.summary)).filter(Boolean).join(' ') };
+  return { booking: str((j.materials || {}).bookingNotes), writeUp: (j.invoices || []).map((i) => str(i.summary)).filter(Boolean).join(' '),
+    items: (j.invoices || []).flatMap((i) => (i.items || []).map((x) => `${str(x.code)} ${str(x.name)}`)) };
+}
+// 12/7 (Matt): warranty work isn't always flagged Warranty in ServiceTitan — the invoice tells us
+// (a "Warranty Parts & Labor" / WARRPL line, or the write-up says the work was done under warranty).
+function isWarrantyWork(repo, date, job) {
+  const n = jobNotes(repo, date, job); if (!n) return false;
+  return n.items.some((x) => /\bWARRPL\b|warranty/i.test(x)) || /(under|covered by)\s+(our|the|a|his|her|their)?\s*[\w\/\- ]{0,25}warranty/i.test(n.writeUp);
 }
 function waivedFee(repo, date, j) {
   if (j.revenue > 0 || j.warranty || j.recall) return null;
@@ -287,6 +294,7 @@ function bridge(repo, date, P) {
       const pj = planByJob[j.job];
       // 12/7 (Matt): a call where the tech got something approved is a converted call, even when ServiceTitan flags it
       // Recall / no-opportunity (e.g. Nick's $725 laundry valve on a "recall", Josh's $11,814 approved repipe on an EST visit)
+      if (!j.warranty && isWarrantyWork(repo, date, j.job)) j.warranty = true;
       const soldSomething = j.converted || j.estSales > 0;
       if (soldSomething) j.converted = true;
       if (/^sold work/i.test(j.type) || (pj && pj.cls === 'sold')) j.cls = 'sold';
@@ -299,7 +307,10 @@ function bridge(repo, date, P) {
       j.plannedAs = pj ? (pj.excluded ? 'excluded: ' + pj.excluded : pj.cls) : null;
     }
     const actualTotal = r2(done.reduce((s, j) => s + j.revenue, 0));
-    const res = { actual: actualTotal, projection: p ? p.projection : null, jobsCompleted: done.length, effects: [], cats: {}, lists: {} };
+    // 12/7 (Matt): work customers approved on these calls that wasn't installed/billed yet (approved $ minus billed $)
+    const futureJobs = done.filter((j) => j.cls !== 'sold' && j.estSales - j.revenue >= 1).map((j) => ({ job: j.job, tech: j.tech, type: j.type, amount: r2(j.estSales - j.revenue) }));
+    const res = { actual: actualTotal, projection: p ? p.projection : null, jobsCompleted: done.length, effects: [], cats: {}, lists: {},
+      future: { amount: r2(futureJobs.reduce((a, x) => a + x.amount, 0)), jobs: futureJobs } };
     if (!p) { out[dept] = res; continue; }
     res.variance = r2(actualTotal - p.projection);
 
@@ -443,6 +454,7 @@ function whyShort(dept, r) {
   else if (wv.length > 1) { const nr = wv.filter((w) => !w.reason).length; parts.push(`${wv.length} dispatch fees not charged (${money(wv.reduce((a, w) => a + w.fee, 0))}${nr ? `, ${nr} with no reason in notes` : ''}).`); }
   const ld = r.cats.lead;
   if (dept === 'Sewer Install' && ld && (ld.ran || ld.planned)) parts.push(`Leads: Ran ${ld.ran} vs ${ld.planned} scheduled.`);
+  if (r.future && r.future.amount >= 1) parts.push(`${money(r.future.amount)} approved for future install.`);
   return parts.length ? parts.join(' ') : 'On plan.';
 }
 
