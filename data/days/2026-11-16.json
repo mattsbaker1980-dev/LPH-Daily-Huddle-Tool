@@ -1,6 +1,6 @@
 {
  "date": "2026-11-16",
- "generatedAt": "2026-12-07T14:12:41.148Z",
+ "generatedAt": "2026-12-07T14:24:10.851Z",
  "plan": {
   "date": "2026-11-16",
   "capturedFrom": "3_Sold Work_Dated 11_16_26 - 11_16_26.xlsx",
@@ -1052,7 +1052,7 @@
        "techs": "Kevin J.",
        "opp": false,
        "converted": false,
-       "warranty": false,
+       "warranty": true,
        "recall": true,
        "revenue": 0,
        "soldBy": "",
@@ -1136,7 +1136,7 @@
        "techs": "Nick E., Bill P., Ben C.",
        "opp": true,
        "converted": true,
-       "warranty": false,
+       "warranty": true,
        "recall": false,
        "revenue": 5333.92,
        "soldBy": "",
@@ -1189,6 +1189,35 @@
        "cls": "demand",
        "planned": false,
        "plannedAs": null
+      }
+     ]
+    },
+    "future": {
+     "amount": 10777.31,
+     "jobs": [
+      {
+       "job": "347693475",
+       "tech": "Robert R.",
+       "type": "Plumbing System Check",
+       "amount": 780.62
+      },
+      {
+       "job": "440718769",
+       "tech": "Tylor H.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 9905.95
+      },
+      {
+       "job": "440792616",
+       "tech": "Nick E.",
+       "type": "Drain Stoppage - Interior Line",
+       "amount": 65.74
+      },
+      {
+       "job": "440844234",
+       "tech": "Ethan J.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 25
       }
      ]
     },
@@ -1303,6 +1332,10 @@
       }
      ]
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 93,
     "waived": [],
     "notesLoaded": true,
@@ -1352,6 +1385,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1366,7 +1403,7 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 73% vs 72% - Avg $1,181 vs $800 - Ran 15 vs 9 scheduled (1 rescheduled, 7 added). SPP: Conv 33% vs 40% - Avg $129 vs $350 - Ran 6 vs 14 scheduled (8 rescheduled). 2 dispatch fees not charged ($128, 2 with no reason in notes).",
+  "Plumbing": "Demand: Conv 73% vs 72% - Avg $1,181 vs $800 - Ran 15 vs 9 scheduled (1 rescheduled, 7 added). SPP: Conv 33% vs 40% - Avg $129 vs $350 - Ran 6 vs 14 scheduled (8 rescheduled). 2 dispatch fees not charged ($128, 2 with no reason in notes). $10,777 approved for future install.",
   "Sewer Service": "Demand: Conv 100% vs 60% - Avg $93 vs $242 - Ran 1 vs 0 scheduled (1 added).",
   "Sewer Install": "On plan."
  },

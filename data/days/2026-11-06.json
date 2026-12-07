@@ -1,6 +1,6 @@
 {
  "date": "2026-11-06",
- "generatedAt": "2026-12-07T14:12:41.100Z",
+ "generatedAt": "2026-12-07T14:24:10.811Z",
  "plan": {
   "date": "2026-11-06",
   "capturedFrom": "10_Sold Work_Dated 11_06_26 - 11_06_26.xlsx",
@@ -855,6 +855,53 @@
       }
      ]
     },
+    "future": {
+     "amount": 8288.12,
+     "jobs": [
+      {
+       "job": "438908846",
+       "tech": "Ethan J.",
+       "type": "Toilet Concern",
+       "amount": 949.49
+      },
+      {
+       "job": "437529688",
+       "tech": "Kevin J.",
+       "type": "Toilet Concern",
+       "amount": 1.41
+      },
+      {
+       "job": "344474809",
+       "tech": "Derrick B.",
+       "type": "Estimate - Plumbing - Functional",
+       "amount": 712.57
+      },
+      {
+       "job": "438969646",
+       "tech": "Robert R.",
+       "type": "Water Heater Concern - Tank - Age 7+",
+       "amount": 702.86
+      },
+      {
+       "job": "439029541",
+       "tech": "Ethan J.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 70.97
+      },
+      {
+       "job": "347452863",
+       "tech": "Derrick B.",
+       "type": "Water Treatment Concern",
+       "amount": 50
+      },
+      {
+       "job": "439030569",
+       "tech": "Kevin J.",
+       "type": "Estimate - Tankless Water Heater - Non-Functional",
+       "amount": 5800.82
+      }
+     ]
+    },
     "variance": 5325.67,
     "waived": [
      {
@@ -978,6 +1025,10 @@
       }
      ]
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -52.2,
     "waived": [
      {
@@ -1045,6 +1096,10 @@
      ],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1059,7 +1114,7 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 92% vs 72% - Avg $1,040 vs $800 - Ran 12 vs 10 scheduled (1 rescheduled, 3 added). SPP: Conv 0% vs 40% - Ran 2 vs 6 scheduled (4 rescheduled). 1 dispatch fee not charged ($79 – no reason in notes).",
+  "Plumbing": "Demand: Conv 92% vs 72% - Avg $1,040 vs $800 - Ran 12 vs 10 scheduled (1 rescheduled, 3 added). SPP: Conv 0% vs 40% - Ran 2 vs 6 scheduled (4 rescheduled). 1 dispatch fee not charged ($79 – no reason in notes). $8,288 approved for future install.",
   "Sewer Service": "Demand: Conv 100% vs 60% - Avg $93 vs $242 - Ran 1 vs 1 scheduled (1 went to warranty/callback, 1 added). 1 dispatch fee not charged ($93 – no reason in notes).",
   "Sewer Install": "Leads: Ran 0 vs 1 scheduled."
  },

@@ -1,6 +1,6 @@
 {
  "date": "2026-11-13",
- "generatedAt": "2026-12-07T14:12:41.141Z",
+ "generatedAt": "2026-12-07T14:24:10.844Z",
  "plan": {
   "date": "2026-11-13",
   "capturedFrom": "1_Sold Work_Dated 11_13_26 - 11_13_26.xlsx",
@@ -985,6 +985,29 @@
       }
      ]
     },
+    "future": {
+     "amount": 4980.15,
+     "jobs": [
+      {
+       "job": "440202921",
+       "tech": "Layne B.",
+       "type": "Faucet Concern",
+       "amount": 3966.7
+      },
+      {
+       "job": "440452182",
+       "tech": "Robert R.",
+       "type": "Leak - Plumbing - Waste/Drain Lines",
+       "amount": 17.6
+      },
+      {
+       "job": "439322664",
+       "tech": "Nick E.",
+       "type": "Winterize/De-Winterize Plumbing",
+       "amount": 995.85
+      }
+     ]
+    },
     "variance": 1976.98,
     "waived": [],
     "notesLoaded": true,
@@ -1059,6 +1082,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1118,6 +1145,10 @@
      ],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1132,7 +1163,7 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 82% vs 72% - Avg $830 vs $800 - Ran 11 vs 8 scheduled (1 rescheduled, 4 added). SPP: Conv 33% vs 40% - Avg $301 vs $350 - Ran 6 vs 11 scheduled (5 rescheduled).",
+  "Plumbing": "Demand: Conv 82% vs 72% - Avg $830 vs $800 - Ran 11 vs 8 scheduled (1 rescheduled, 4 added). SPP: Conv 33% vs 40% - Avg $301 vs $350 - Ran 6 vs 11 scheduled (5 rescheduled). $4,980 approved for future install.",
   "Sewer Service": "On plan.",
   "Sewer Install": "Leads: Ran 0 vs 1 scheduled."
  },

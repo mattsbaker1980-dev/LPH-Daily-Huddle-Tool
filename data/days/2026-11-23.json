@@ -1,6 +1,6 @@
 {
  "date": "2026-11-23",
- "generatedAt": "2026-12-07T14:12:41.181Z",
+ "generatedAt": "2026-12-07T14:24:10.887Z",
  "plan": {
   "date": "2026-11-23",
   "capturedFrom": "0_Sold Work_Dated 11_23_26 - 11_23_26.xlsx",
@@ -624,15 +624,15 @@
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 3456,
-      "detail": "13 run vs 7 planned"
+      "amount": 2880,
+      "detail": "12 run vs 7 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -288,
-      "detail": "9 of 13 converted (69% vs 72% plan)"
+      "amount": 288,
+      "detail": "9 of 12 converted (75% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
@@ -646,8 +646,8 @@
       "key": "demand_fees",
       "cat": "demand",
       "label": "Fees on unconverted demand calls",
-      "amount": 207,
-      "detail": "3 call(s) with a dispatch/diagnostic fee"
+      "amount": 158,
+      "detail": "2 call(s) with a dispatch/diagnostic fee"
      },
      {
       "key": "spp_volume",
@@ -686,21 +686,28 @@
         "later": "board:2026-11-24"
        }
       ]
+     },
+     {
+      "key": "wcn",
+      "cat": "wcn",
+      "label": "Revenue on warranty / callback / no-opportunity calls",
+      "amount": 49,
+      "detail": "1 job(s)"
      }
     ],
     "cats": {
      "demand": {
       "planned": 7,
-      "ran": 13,
+      "ran": 12,
       "converted": 9,
-      "convRate": 0.6923076923076923,
+      "convRate": 0.75,
       "planConv": 0.72,
       "avgTicket": 409.7788888888889,
       "planAvg": 800,
-      "revenue": 3895.01,
+      "revenue": 3846.01,
       "planRev": 4032,
       "plannedRan": 7,
-      "addedRan": 6,
+      "addedRan": 5,
       "missed": 0,
       "rescheduled": 0,
       "reclassed": 0
@@ -756,8 +763,8 @@
      },
      "wcn": {
       "planned": 4,
-      "ran": 6,
-      "revenue": 0
+      "ran": 7,
+      "revenue": 49
      }
     },
     "lists": {
@@ -1028,7 +1035,7 @@
        "techs": "Ben C., Layne B.",
        "opp": true,
        "converted": false,
-       "warranty": false,
+       "warranty": true,
        "recall": false,
        "revenue": 49,
        "soldBy": "",
@@ -1036,7 +1043,7 @@
        "estSales": 0,
        "scheduled": "2026-11-23",
        "isLead": false,
-       "cls": "demand",
+       "cls": "wcn",
        "planned": false,
        "plannedAs": null
       },
@@ -1081,6 +1088,35 @@
        "cls": "wcn",
        "planned": false,
        "plannedAs": null
+      }
+     ]
+    },
+    "future": {
+     "amount": 935.91,
+     "jobs": [
+      {
+       "job": "442168644",
+       "tech": "Robert R.",
+       "type": "Water Heater Concern - Tank - Age 7+",
+       "amount": 50
+      },
+      {
+       "job": "442181800",
+       "tech": "Derrick B.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 106.1
+      },
+      {
+       "job": "440268481",
+       "tech": "Robert R.",
+       "type": "Plumbing System Check",
+       "amount": 361.31
+      },
+      {
+       "job": "442430632",
+       "tech": "Tylor H.",
+       "type": "Sump Pump Concern",
+       "amount": 418.5
       }
      ]
     },
@@ -1220,6 +1256,17 @@
       }
      ]
     },
+    "future": {
+     "amount": 964.54,
+     "jobs": [
+      {
+       "job": "442386476",
+       "tech": "Josh T.",
+       "type": "Drain Stoppage - Main Line",
+       "amount": 964.54
+      }
+     ]
+    },
     "variance": 425.8,
     "waived": [],
     "notesLoaded": true,
@@ -1260,6 +1307,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1274,12 +1325,12 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 69% vs 72% - Avg $410 vs $800 - Ran 13 vs 7 scheduled (6 added). SPP: Conv 40% vs 40% - Avg $273 vs $350 - Ran 10 vs 13 scheduled (3 rescheduled). Sold work: $502 vs $1,221 scheduled.",
-  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $286 vs $242 - Ran 2 vs 1 scheduled (1 didn't run, 2 added).",
+  "Plumbing": "Demand: Conv 75% vs 72% - Avg $410 vs $800 - Ran 12 vs 7 scheduled (5 added). SPP: Conv 40% vs 40% - Avg $273 vs $350 - Ran 10 vs 13 scheduled (3 rescheduled). Sold work: $502 vs $1,221 scheduled. $936 approved for future install.",
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $286 vs $242 - Ran 2 vs 1 scheduled (1 didn't run, 2 added). $965 approved for future install.",
   "Sewer Install": "On plan."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $1,585 ($5,488 vs $7,073). Ran 13 demand calls vs 7 planned (6 added during the day) +$3,456; converted 9 of 13 (69% vs 72%) -$288; average demand ticket $410 vs $800 -$3,512. Ran 10 SPP calls vs 13 planned (3 rescheduled) -$420; average SPP ticket $273 vs $350 -$309. $719 of scheduled sold work didn't finish (Derrick's $719 sold work, now on 11/24).",
+  "Plumbing": "Plumbing missed projection by $1,585 ($5,488 vs $7,073). Ran 12 demand calls vs 7 planned (5 added during the day) +$2,880; converted 9 of 12 (75% vs 72%) +$288; average demand ticket $410 vs $800 -$3,512. Ran 10 SPP calls vs 13 planned (3 rescheduled) -$420; average SPP ticket $273 vs $350 -$309. $719 of scheduled sold work didn't finish (Derrick's $719 sold work, now on 11/24).",
   "Sewer Service": "Sewer Service beat projection by $426 ($571 vs $145). Ran 2 demand calls vs 1 planned (1 planned didn't run, 2 added during the day); converted 2 of 2 (100% vs 60%) +$194.",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 0 sewer estimate visit(s) ran vs 0 scheduled."
  }

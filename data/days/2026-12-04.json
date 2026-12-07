@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-07T14:12:41.246Z",
+ "generatedAt": "2026-12-07T14:24:10.953Z",
  "plan": {
   "date": "2026-12-04",
   "capturedFrom": "0_Sold Work_Dated 12_04_26 - 12_04_26.xlsx",
@@ -608,15 +608,15 @@
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": -576,
-      "detail": "8 run vs 9 planned"
+      "amount": -1728,
+      "detail": "6 run vs 9 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -2208,
-      "detail": "3 of 8 converted (38% vs 72% plan)"
+      "amount": -1056,
+      "detail": "3 of 6 converted (50% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
@@ -659,19 +659,19 @@
     "cats": {
      "demand": {
       "planned": 9,
-      "ran": 8,
+      "ran": 6,
       "converted": 3,
-      "convRate": 0.375,
+      "convRate": 0.5,
       "planConv": 0.72,
       "avgTicket": 295.47,
       "planAvg": 800,
       "revenue": 1063.41,
       "planRev": 5184,
-      "plannedRan": 7,
+      "plannedRan": 5,
       "addedRan": 1,
       "missed": 2,
       "rescheduled": 0,
-      "reclassed": 0
+      "reclassed": 2
      },
      "spp": {
       "planned": 10,
@@ -732,7 +732,7 @@
      },
      "wcn": {
       "planned": 0,
-      "ran": 4,
+      "ran": 6,
       "revenue": 0
      }
     },
@@ -955,23 +955,19 @@
       }
      ]
     },
+    "future": {
+     "amount": 11814.35,
+     "jobs": [
+      {
+       "job": "444387922",
+       "tech": "Josh T.",
+       "type": "Estimate - Plumbing - Functional",
+       "amount": 11814.35
+      }
+     ]
+    },
     "variance": -4924.99,
-    "waived": [
-     {
-      "job": "444500440",
-      "tech": "Nick E.",
-      "type": "Faucet Concern",
-      "fee": 49,
-      "reason": null
-     },
-     {
-      "job": "443501050",
-      "tech": "Kevin J.",
-      "type": "Water Treatment Concern",
-      "fee": 49,
-      "reason": null
-     }
-    ],
+    "waived": [],
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
@@ -1044,6 +1040,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 279.8,
     "waived": [],
     "notesLoaded": true,
@@ -1093,6 +1093,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1107,12 +1111,12 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 38% vs 72% - Avg $295 vs $800 - Ran 8 vs 9 scheduled (2 didn't run, 1 added). SPP: Conv 33% vs 40% - Avg $298 vs $350 - Ran 6 vs 10 scheduled (4 rescheduled). 2 dispatch fees not charged ($98, 2 with no reason in notes).",
+  "Plumbing": "Demand: Conv 50% vs 72% - Avg $295 vs $800 - Ran 6 vs 9 scheduled (2 didn't run, 2 went to warranty/callback, 1 added). SPP: Conv 33% vs 40% - Avg $298 vs $350 - Ran 6 vs 10 scheduled (4 rescheduled). $11,814 approved for future install.",
   "Sewer Service": "Demand: Conv 100% vs 60% - Avg $425 vs $242 - Ran 1 vs 1 scheduled.",
   "Sewer Install": "On plan."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $4,925 ($22,816 vs $27,741). Ran 8 demand calls vs 9 planned (2 planned didn't run, 1 added during the day); converted 3 of 8 (38% vs 72%) -$2,208; average demand ticket $295 vs $800 -$1,514. Ran 6 SPP calls vs 10 planned (4 rescheduled).",
+  "Plumbing": "Plumbing missed projection by $4,925 ($22,816 vs $27,741). Ran 6 demand calls vs 9 planned (2 planned didn't run, 2 went to warranty/callback, 1 added during the day) -$1,728; converted 3 of 6 (50% vs 72%) -$1,056; average demand ticket $295 vs $800 -$1,514. Ran 6 SPP calls vs 10 planned (4 rescheduled).",
   "Sewer Service": "Sewer Service beat projection by $280 ($425 vs $145). Average demand ticket $425 vs $242 +$183.",
   "Sewer Install": "Sewer Install landed right on projection ($12,520 vs $12,520). 0 sewer estimate visit(s) ran vs 0 scheduled."
  }

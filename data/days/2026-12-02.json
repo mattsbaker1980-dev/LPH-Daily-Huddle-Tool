@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generatedAt": "2026-12-07T14:12:41.234Z",
+ "generatedAt": "2026-12-07T14:24:10.943Z",
  "plan": {
   "date": "2026-12-02",
   "capturedFrom": "1_Sold Work_Dated 12_02_26 - 12_02_26.xlsx",
@@ -1083,6 +1083,35 @@
       }
      ]
     },
+    "future": {
+     "amount": 20382.76,
+     "jobs": [
+      {
+       "job": "444103976",
+       "tech": "Robert R.",
+       "type": "Toilet Concern",
+       "amount": 5.93
+      },
+      {
+       "job": "444084776",
+       "tech": "Derrick B.",
+       "type": "Water Heater Concern - Tank - Age 7+",
+       "amount": 10866.83
+      },
+      {
+       "job": "444116068",
+       "tech": "Nick E.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 9460
+      },
+      {
+       "job": "444115379",
+       "tech": "Nick E.",
+       "type": "Faucet Concern",
+       "amount": 50
+      }
+     ]
+    },
     "variance": -1039.56,
     "waived": [
      {
@@ -1184,6 +1213,10 @@
      ],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -145.2,
     "waived": [],
     "notesLoaded": true,
@@ -1224,6 +1257,17 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 12520,
+     "jobs": [
+      {
+       "job": "443727614",
+       "tech": "Josh T.",
+       "type": "Sewer Camera Video Inspection - Tech Lead",
+       "amount": 12520
+      }
+     ]
+    },
     "variance": 0,
     "waived": [
      {
@@ -1246,9 +1290,9 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 67% vs 72% - Avg $658 vs $800 - Ran 15 vs 11 scheduled (4 added). SPP: Conv 0% vs 40% - Ran 8 vs 14 scheduled (6 rescheduled). Sold work: $1,813 vs $1,231 scheduled. 1 dispatch fee not charged ($79 – no reason in notes).",
+  "Plumbing": "Demand: Conv 67% vs 72% - Avg $658 vs $800 - Ran 15 vs 11 scheduled (4 added). SPP: Conv 0% vs 40% - Ran 8 vs 14 scheduled (6 rescheduled). Sold work: $1,813 vs $1,231 scheduled. 1 dispatch fee not charged ($79 – no reason in notes). $20,383 approved for future install.",
   "Sewer Service": "Demand: Ran 0 vs 1 scheduled (1 didn't run).",
-  "Sewer Install": "1 dispatch fee not charged ($79 – no reason in notes). Leads: Ran 1 vs 1 scheduled."
+  "Sewer Install": "1 dispatch fee not charged ($79 – no reason in notes). Leads: Ran 1 vs 1 scheduled. $12,520 approved for future install."
  },
  "whyLong": {
   "Plumbing": "Plumbing missed projection by $1,040 ($8,487 vs $9,527). Ran 15 demand calls vs 11 planned (4 added during the day) +$2,304; converted 10 of 15 (67% vs 72%) -$640; average demand ticket $658 vs $800 -$1,424. Ran 8 SPP calls vs 14 planned (6 rescheduled) -$840; converted 0 of 8 (0% vs 40%) -$1,120. $633 of sold work was added after the morning board (Kevin's $633).",

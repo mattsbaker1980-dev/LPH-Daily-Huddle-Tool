@@ -1,6 +1,6 @@
 {
  "date": "2026-11-09",
- "generatedAt": "2026-12-07T14:12:41.110Z",
+ "generatedAt": "2026-12-07T14:24:10.819Z",
  "plan": {
   "date": "2026-11-09",
   "capturedFrom": "0_Sold Work_Dated 11_09_26 - 11_09_26.xlsx",
@@ -1279,7 +1279,7 @@
        "techs": "Ethan J., Reese G.",
        "opp": true,
        "converted": true,
-       "warranty": false,
+       "warranty": true,
        "recall": false,
        "revenue": 3195.94,
        "soldBy": "",
@@ -1311,6 +1311,35 @@
        "cls": "wcn",
        "planned": false,
        "plannedAs": null
+      }
+     ]
+    },
+    "future": {
+     "amount": 2800.16,
+     "jobs": [
+      {
+       "job": "263384951",
+       "tech": "Layne B.",
+       "type": "Plumbing System Check",
+       "amount": 469.2
+      },
+      {
+       "job": "439229481",
+       "tech": "Robert R.",
+       "type": "Water Treatment Concern",
+       "amount": 185.6
+      },
+      {
+       "job": "439207208",
+       "tech": "Derrick B.",
+       "type": "Faucet Concern",
+       "amount": 50
+      },
+      {
+       "job": "439228493",
+       "tech": "Robert R.",
+       "type": "Drain Stoppage - Interior Line",
+       "amount": 2095.36
       }
      ]
     },
@@ -1410,6 +1439,17 @@
       }
      ]
     },
+    "future": {
+     "amount": 9080,
+     "jobs": [
+      {
+       "job": "439230632",
+       "tech": "Nick E.",
+       "type": "Sewer Camera Video Inspection - Svc Request",
+       "amount": 9080
+      }
+     ]
+    },
     "variance": -52.2,
     "waived": [],
     "notesLoaded": true,
@@ -1469,6 +1509,10 @@
      ],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [
      {
@@ -1491,8 +1535,8 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 76% vs 72% - Avg $502 vs $800 - Ran 17 vs 13 scheduled (1 didn't run, 5 added). SPP: Conv 100% vs 40% - Avg $260 vs $350 - Ran 3 vs 9 scheduled (6 rescheduled).",
-  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $47 vs $242 - Ran 2 vs 1 scheduled (1 added).",
+  "Plumbing": "Demand: Conv 76% vs 72% - Avg $502 vs $800 - Ran 17 vs 13 scheduled (1 didn't run, 5 added). SPP: Conv 100% vs 40% - Avg $260 vs $350 - Ran 3 vs 9 scheduled (6 rescheduled). $2,800 approved for future install.",
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $47 vs $242 - Ran 2 vs 1 scheduled (1 added). $9,080 approved for future install.",
   "Sewer Install": "1 dispatch fee not charged ($49 – no reason in notes). Leads: Ran 1 vs 2 scheduled."
  },
  "whyLong": {

@@ -1,6 +1,6 @@
 {
  "date": "2026-11-05",
- "generatedAt": "2026-12-07T14:12:41.089Z",
+ "generatedAt": "2026-12-07T14:24:10.798Z",
  "plan": {
   "date": "2026-11-05",
   "capturedFrom": "9_Sold Work_Dated 11_05_26 - 11_05_26.xlsx",
@@ -830,6 +830,35 @@
       }
      ]
     },
+    "future": {
+     "amount": 2932.77,
+     "jobs": [
+      {
+       "job": "438081576",
+       "tech": "Layne B.",
+       "type": "Faucet Concern",
+       "amount": 377.5
+      },
+      {
+       "job": "438740653",
+       "tech": "Robert R.",
+       "type": "Drain Stoppage - Interior Line",
+       "amount": 354.87
+      },
+      {
+       "job": "438722865",
+       "tech": "Tylor H.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 1600.4
+      },
+      {
+       "job": "438731310",
+       "tech": "Robert R.",
+       "type": "Water Heater Concern - Tankless - Age 6-12",
+       "amount": 600
+      }
+     ]
+    },
     "variance": -2817.37,
     "waived": [],
     "notesLoaded": true,
@@ -926,6 +955,10 @@
       }
      ]
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -52.2,
     "waived": [
      {
@@ -974,6 +1007,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -988,7 +1025,7 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 60% vs 72% - Avg $654 vs $800 - Ran 10 vs 6 scheduled (4 added). SPP: Conv 20% vs 40% - Avg $134 vs $350 - Ran 5 vs 12 scheduled (7 rescheduled). Sold work: $14,645 vs $16,564 scheduled.",
+  "Plumbing": "Demand: Conv 60% vs 72% - Avg $654 vs $800 - Ran 10 vs 6 scheduled (4 added). SPP: Conv 20% vs 40% - Avg $134 vs $350 - Ran 5 vs 12 scheduled (7 rescheduled). Sold work: $14,645 vs $16,564 scheduled. $2,933 approved for future install.",
   "Sewer Service": "Demand: Conv 50% vs 60% - Avg $93 vs $242 - Ran 2 vs 1 scheduled (1 added). 1 dispatch fee not charged ($149 – Waived dispatched fee for the miscommunication).",
   "Sewer Install": "On plan."
  },

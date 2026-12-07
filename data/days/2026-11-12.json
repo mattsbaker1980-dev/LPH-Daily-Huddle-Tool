@@ -1,6 +1,6 @@
 {
  "date": "2026-11-12",
- "generatedAt": "2026-12-07T14:12:41.135Z",
+ "generatedAt": "2026-12-07T14:24:10.839Z",
  "plan": {
   "date": "2026-11-12",
   "capturedFrom": "1_Sold Work_Dated 11_12_26 - 11_12_26.xlsx",
@@ -909,6 +909,41 @@
       }
      ]
     },
+    "future": {
+     "amount": 19569.42,
+     "jobs": [
+      {
+       "job": "439321413",
+       "tech": "Tylor H.",
+       "type": "Estimate - Plumbing - Functional",
+       "amount": 1238.5
+      },
+      {
+       "job": "439793633",
+       "tech": "Ethan J.",
+       "type": "Toilet Concern",
+       "amount": 142.42
+      },
+      {
+       "job": "439877321",
+       "tech": "Derrick B.",
+       "type": "Faucet Concern",
+       "amount": 14.95
+      },
+      {
+       "job": "439800007",
+       "tech": "Derrick B.",
+       "type": "Leak - Plumbing - Waste/Drain Lines",
+       "amount": 298.55
+      },
+      {
+       "job": "440206256",
+       "tech": "Nick E.",
+       "type": "Non-Repair - Plumbing",
+       "amount": 17875
+      }
+     ]
+    },
     "variance": -2389.71,
     "waived": [
      {
@@ -991,6 +1026,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -52.2,
     "waived": [],
     "notesLoaded": true,
@@ -1031,6 +1070,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1045,7 +1088,7 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 80% vs 72% - Avg $532 vs $800 - Ran 10 vs 9 scheduled (2 rescheduled, 2 added). SPP: Conv 0% vs 40% - Ran 6 vs 10 scheduled (5 rescheduled, 1 added). 1 dispatch fee not charged ($49 – no reason in notes).",
+  "Plumbing": "Demand: Conv 80% vs 72% - Avg $532 vs $800 - Ran 10 vs 9 scheduled (2 rescheduled, 2 added). SPP: Conv 0% vs 40% - Ran 6 vs 10 scheduled (5 rescheduled, 1 added). 1 dispatch fee not charged ($49 – no reason in notes). $19,569 approved for future install.",
   "Sewer Service": "Demand: Conv 100% vs 60% - Avg $93 vs $242 - Ran 1 vs 1 scheduled.",
   "Sewer Install": "Leads: Ran 1 vs 1 scheduled."
  },

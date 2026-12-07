@@ -1,6 +1,6 @@
 {
  "date": "2026-11-17",
- "generatedAt": "2026-12-07T14:12:41.156Z",
+ "generatedAt": "2026-12-07T14:24:10.861Z",
  "plan": {
   "date": "2026-11-17",
   "capturedFrom": "1_Sold Work_Dated 11_17_26 - 11_17_26.xlsx",
@@ -1278,6 +1278,47 @@
       }
      ]
     },
+    "future": {
+     "amount": 6274.84,
+     "jobs": [
+      {
+       "job": "439127877",
+       "tech": "Nick E.",
+       "type": "Estimate - Plumbing - Functional",
+       "amount": 2088.21
+      },
+      {
+       "job": "440637382",
+       "tech": "Nick E.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 2592.45
+      },
+      {
+       "job": "441012926",
+       "tech": "Derrick B.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 30.5
+      },
+      {
+       "job": "441008695",
+       "tech": "Nick E.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 725.48
+      },
+      {
+       "job": "440923346",
+       "tech": "Robert R.",
+       "type": "Estimate - Tank Water Heater - Functional",
+       "amount": 198.2
+      },
+      {
+       "job": "440961147",
+       "tech": "Derrick B.",
+       "type": "Water Treatment Concern",
+       "amount": 640
+      }
+     ]
+    },
     "variance": -2098.94,
     "waived": [
      {
@@ -1379,6 +1420,10 @@
      ],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -145.2,
     "waived": [],
     "notesLoaded": true,
@@ -1441,6 +1486,10 @@
       }
      ]
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [
      {
@@ -1463,7 +1512,7 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 83% vs 72% - Avg $663 vs $800 - Ran 12 vs 13 scheduled (1 rescheduled, 2 went to warranty/callback, 2 added). SPP: Conv 17% vs 40% - Avg $722 vs $350 - Ran 6 vs 14 scheduled (8 rescheduled). 1 dispatch fee not charged ($49 – no reason in notes).",
+  "Plumbing": "Demand: Conv 83% vs 72% - Avg $663 vs $800 - Ran 12 vs 13 scheduled (1 rescheduled, 2 went to warranty/callback, 2 added). SPP: Conv 17% vs 40% - Avg $722 vs $350 - Ran 6 vs 14 scheduled (8 rescheduled). 1 dispatch fee not charged ($49 – no reason in notes). $6,275 approved for future install.",
   "Sewer Service": "Demand: Ran 0 vs 1 scheduled (1 didn't run).",
   "Sewer Install": "1 dispatch fee not charged ($93 – no reason in notes). Leads: Ran 1 vs 0 scheduled."
  },

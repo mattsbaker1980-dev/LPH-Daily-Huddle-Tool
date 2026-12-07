@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "generatedAt": "2026-12-07T14:12:41.215Z",
+ "generatedAt": "2026-12-07T14:24:10.919Z",
  "plan": {
   "date": "2026-11-27",
   "capturedFrom": "1_Sold Work_Dated 11_27_26 - 11_27_26.xlsx",
@@ -649,7 +649,7 @@
        "techs": "Josh T.",
        "opp": false,
        "converted": false,
-       "warranty": false,
+       "warranty": true,
        "recall": false,
        "revenue": 0,
        "soldBy": "",
@@ -684,6 +684,23 @@
       }
      ]
     },
+    "future": {
+     "amount": 9356.95,
+     "jobs": [
+      {
+       "job": "443248051",
+       "tech": "Tylor H.",
+       "type": "Sump Pump Concern",
+       "amount": 826.57
+      },
+      {
+       "job": "443233681",
+       "tech": "Josh T.",
+       "type": "Water Heater Concern - Tankless - Age 6-12",
+       "amount": 8530.38
+      }
+     ]
+    },
     "variance": -1876.3,
     "waived": [
      {
@@ -691,13 +708,6 @@
       "tech": "Josh T.",
       "type": "Water Heater Concern - Tankless - Age 6-12",
       "fee": 79,
-      "reason": null
-     },
-     {
-      "job": "443234250",
-      "tech": "Josh T.",
-      "type": "Leak - Plumbing - Under Cabinet",
-      "fee": 49,
       "reason": null
      }
     ],
@@ -814,6 +824,17 @@
       }
      ]
     },
+    "future": {
+     "amount": 50,
+     "jobs": [
+      {
+       "job": "443236224",
+       "tech": "Tylor H.",
+       "type": "Drain Stoppage - Main Line",
+       "amount": 50
+      }
+     ]
+    },
     "variance": 158.75,
     "waived": [],
     "notesLoaded": true,
@@ -854,6 +875,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -868,8 +893,8 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 43% vs 72% - Avg $156 vs $800 - Ran 7 vs 2 scheduled (5 added). SPP: Conv 0% vs 40% - Ran 10 vs 10 scheduled. 2 dispatch fees not charged ($128, 2 with no reason in notes).",
-  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $304 vs $242 - Ran 1 vs 1 scheduled (1 didn't run, 1 added).",
+  "Plumbing": "Demand: Conv 43% vs 72% - Avg $156 vs $800 - Ran 7 vs 2 scheduled (5 added). SPP: Conv 0% vs 40% - Ran 10 vs 10 scheduled. 1 dispatch fee not charged ($79 – no reason in notes). $9,357 approved for future install.",
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $304 vs $242 - Ran 1 vs 1 scheduled (1 didn't run, 1 added). $50 approved for future install.",
   "Sewer Install": "On plan."
  },
  "whyLong": {

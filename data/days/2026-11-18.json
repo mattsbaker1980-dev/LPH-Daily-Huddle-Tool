@@ -1,6 +1,6 @@
 {
  "date": "2026-11-18",
- "generatedAt": "2026-12-07T14:12:41.163Z",
+ "generatedAt": "2026-12-07T14:24:10.870Z",
  "plan": {
   "date": "2026-11-18",
   "capturedFrom": "1_Sold Work_Dated 11_18_26 - 11_18_26.xlsx",
@@ -997,6 +997,17 @@
       }
      ]
     },
+    "future": {
+     "amount": 744.5,
+     "jobs": [
+      {
+       "job": "438736703",
+       "tech": "Josh T.",
+       "type": "Estimate - Plumbing - Functional",
+       "amount": 744.5
+      }
+     ]
+    },
     "variance": -1479.37,
     "waived": [],
     "notesLoaded": true,
@@ -1090,6 +1101,10 @@
      ],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -145.2,
     "waived": [],
     "notesLoaded": true,
@@ -1149,6 +1164,10 @@
      ],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1163,7 +1182,7 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 71% vs 72% - Avg $328 vs $800 - Ran 7 vs 5 scheduled (2 added). SPP: Conv 27% vs 40% - Avg $605 vs $350 - Ran 11 vs 13 scheduled (3 rescheduled, 1 added).",
+  "Plumbing": "Demand: Conv 71% vs 72% - Avg $328 vs $800 - Ran 7 vs 5 scheduled (2 added). SPP: Conv 27% vs 40% - Avg $605 vs $350 - Ran 11 vs 13 scheduled (3 rescheduled, 1 added). $745 approved for future install.",
   "Sewer Service": "Demand: Ran 0 vs 1 scheduled (1 didn't run).",
   "Sewer Install": "Leads: Ran 0 vs 1 scheduled."
  },

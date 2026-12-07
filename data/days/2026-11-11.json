@@ -1,6 +1,6 @@
 {
  "date": "2026-11-11",
- "generatedAt": "2026-12-07T14:12:41.129Z",
+ "generatedAt": "2026-12-07T14:24:10.833Z",
  "plan": {
   "date": "2026-11-11",
   "capturedFrom": "0_Sold Work_Dated 11_11_26 - 11_11_26.xlsx",
@@ -957,6 +957,10 @@
       }
      ]
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -2456.09,
     "waived": [],
     "notesLoaded": true,
@@ -1092,6 +1096,10 @@
      ],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -9051.4,
     "waived": [],
     "notesLoaded": true,
@@ -1199,6 +1207,10 @@
        "plannedAs": null
       }
      ]
+    },
+    "future": {
+     "amount": 0,
+     "jobs": []
     },
     "variance": 9560,
     "waived": [

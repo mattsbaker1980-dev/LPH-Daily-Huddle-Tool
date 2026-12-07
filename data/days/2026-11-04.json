@@ -1,6 +1,6 @@
 {
  "date": "2026-11-04",
- "generatedAt": "2026-12-07T14:12:41.073Z",
+ "generatedAt": "2026-12-07T14:24:10.786Z",
  "plan": {
   "date": "2026-11-04",
   "capturedFrom": "8_Sold Work_Dated 11_04_26 - 11_04_26.xlsx",
@@ -994,6 +994,29 @@
       }
      ]
     },
+    "future": {
+     "amount": 2976.78,
+     "jobs": [
+      {
+       "job": "438313801",
+       "tech": "Tylor H.",
+       "type": "Leak - Plumbing - Water Lines",
+       "amount": 2700.18
+      },
+      {
+       "job": "437846660",
+       "tech": "Derrick B.",
+       "type": "Estimate - Tank Water Heater - Functional",
+       "amount": 226.6
+      },
+      {
+       "job": "438275371",
+       "tech": "Ethan J.",
+       "type": "Leak - Plumbing - Under Cabinet",
+       "amount": 50
+      }
+     ]
+    },
     "variance": 16080.37,
     "waived": [
      {
@@ -1126,6 +1149,10 @@
       }
      ]
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 932.43,
     "waived": [],
     "notesLoaded": true,
@@ -1166,6 +1193,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1180,7 +1211,7 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 73% vs 72% - Avg $2,125 vs $800 - Ran 11 vs 8 scheduled (1 didn't run, 1 went to warranty/callback, 5 added). SPP: Conv 40% vs 40% - Avg $2,684 vs $350 - Ran 5 vs 12 scheduled (7 rescheduled). 1 dispatch fee not charged ($79 – no reason in notes).",
+  "Plumbing": "Demand: Conv 73% vs 72% - Avg $2,125 vs $800 - Ran 11 vs 8 scheduled (1 didn't run, 1 went to warranty/callback, 5 added). SPP: Conv 40% vs 40% - Avg $2,684 vs $350 - Ran 5 vs 12 scheduled (7 rescheduled). 1 dispatch fee not charged ($79 – no reason in notes). $2,977 approved for future install.",
   "Sewer Service": "Demand: Conv 100% vs 60% - Avg $466 vs $242 - Ran 2 vs 0 scheduled (2 added).",
   "Sewer Install": "Leads: Ran 1 vs 2 scheduled."
  },

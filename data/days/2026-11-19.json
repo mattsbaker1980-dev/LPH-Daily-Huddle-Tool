@@ -1,6 +1,6 @@
 {
  "date": "2026-11-19",
- "generatedAt": "2026-12-07T14:12:41.167Z",
+ "generatedAt": "2026-12-07T14:24:10.875Z",
  "plan": {
   "date": "2026-11-19",
   "capturedFrom": "1_Sold Work_Dated 11_19_26 - 11_19_26.xlsx",
@@ -908,6 +908,17 @@
       }
      ]
     },
+    "future": {
+     "amount": 1,
+     "jobs": [
+      {
+       "job": "441013544",
+       "tech": "Josh T.",
+       "type": "Faucet Concern",
+       "amount": 1
+      }
+     ]
+    },
     "variance": 2088.78,
     "waived": [],
     "notesLoaded": true,
@@ -982,16 +993,12 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": -141.4,
-    "waived": [
-     {
-      "job": "441734960",
-      "tech": "Ethan J.",
-      "type": "Drain Stoppage - Main Line",
-      "fee": 79,
-      "reason": null
-     }
-    ],
+    "waived": [],
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
@@ -1039,6 +1046,10 @@
      "missed": [],
      "added": []
     },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
     "variance": 0,
     "waived": [],
     "notesLoaded": true,
@@ -1053,8 +1064,8 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 89% vs 72% - Avg $831 vs $800 - Ran 9 vs 7 scheduled (2 rescheduled, 4 added). SPP: Conv 20% vs 40% - Avg $451 vs $350 - Ran 5 vs 7 scheduled (2 rescheduled).",
-  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $149 vs $242 - Ran 1 vs 2 scheduled (1 went to warranty/callback). 1 dispatch fee not charged ($79 – no reason in notes).",
+  "Plumbing": "Demand: Conv 89% vs 72% - Avg $831 vs $800 - Ran 9 vs 7 scheduled (2 rescheduled, 4 added). SPP: Conv 20% vs 40% - Avg $451 vs $350 - Ran 5 vs 7 scheduled (2 rescheduled). $1 approved for future install.",
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $149 vs $242 - Ran 1 vs 2 scheduled (1 went to warranty/callback).",
   "Sewer Install": "Leads: Ran 0 vs 2 scheduled."
  },
  "whyLong": {
