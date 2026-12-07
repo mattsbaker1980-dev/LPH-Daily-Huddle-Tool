@@ -285,8 +285,12 @@ function bridge(repo, date, P) {
     // classify actual jobs (use the morning plan's class when the job was on the board — it had tags)
     for (const j of done) {
       const pj = planByJob[j.job];
+      // 12/7 (Matt): a call where the tech got something approved is a converted call, even when ServiceTitan flags it
+      // Recall / no-opportunity (e.g. Nick's $725 laundry valve on a "recall", Josh's $11,814 approved repipe on an EST visit)
+      const soldSomething = j.converted || j.estSales > 0;
+      if (soldSomething) j.converted = true;
       if (/^sold work/i.test(j.type) || (pj && pj.cls === 'sold')) j.cls = 'sold';
-      else if (!j.opp || j.warranty || j.recall) j.cls = 'wcn';
+      else if ((!j.opp || j.warranty || j.recall) && !soldSomething) j.cls = 'wcn';
       else if (dept === 'Sewer Install') j.cls = 'lead';
       else if (pj && (pj.cls === 'demand' || pj.cls === 'spp')) j.cls = pj.cls;
       else if (dept === 'Plumbing' && /system c/i.test(j.bu)) j.cls = 'spp';
