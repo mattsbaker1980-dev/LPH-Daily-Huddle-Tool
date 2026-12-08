@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-12-07T14:24:10.928Z",
+ "generatedAt": "2026-12-08T13:46:16.339Z",
  "plan": {
   "date": "2026-11-30",
   "capturedFrom": "0_Sold Work_Dated 11_30_26 - 11_30_26.xlsx",
@@ -1229,8 +1229,8 @@
       "planRev": 580.8,
       "plannedRan": 0,
       "addedRan": 4,
-      "missed": 3,
-      "rescheduled": 1,
+      "missed": 2,
+      "rescheduled": 2,
       "reclassed": 0
      },
      "sold": {
@@ -1301,7 +1301,7 @@
        "appt": "10:30",
        "cls": "demand",
        "excluded": null,
-       "later": null
+       "later": "board:2026-12-08"
       },
       {
        "job": "443246979",
@@ -1517,7 +1517,7 @@
  },
  "why": {
   "Plumbing": "Demand: Conv 56% vs 72% - Avg $507 vs $800 - Ran 16 vs 12 scheduled (1 didn't run, 4 added). SPP: Conv 14% vs 40% - Avg $0 vs $350 - Ran 7 vs 8 scheduled (1 rescheduled). Sold work: $5,012 vs $4,332 scheduled. $5,806 approved for future install.",
-  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $239 vs $242 - Ran 4 vs 4 scheduled (1 rescheduled, 3 didn't run, 4 added). 1 dispatch fee not charged ($79 – no reason in notes). $478 approved for future install.",
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $239 vs $242 - Ran 4 vs 4 scheduled (2 rescheduled, 2 didn't run, 4 added). 1 dispatch fee not charged ($79 – no reason in notes). $478 approved for future install.",
   "Sewer Install": "1 dispatch fee not charged ($79 – no reason in notes). Leads: Ran 1 vs 0 scheduled."
  },
  "whyLong": {

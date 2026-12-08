@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
- "source": "0_Daily Job Detail_Dated 11_30_26 - 12_06_26.xlsx",
- "savedAt": "2026-12-07T13:46:29.490Z",
+ "source": "3_Daily Job Detail_Dated 12_01_26 - 12_07_26.xlsx",
+ "savedAt": "2026-12-08T13:46:16.081Z",
  "total": 10849.79,
  "firstTotal": 10849.79,
  "jobs": [
@@ -336,7 +336,7 @@
    "dept": "Plumbing",
    "tech": "Robert R.",
    "techs": "Robert R.",
-   "opp": true,
+   "opp": false,
    "converted": false,
    "warranty": false,
    "recall": false,

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-07T14:24:10.953Z",
+ "generatedAt": "2026-12-08T13:46:16.384Z",
  "plan": {
   "date": "2026-12-04",
   "capturedFrom": "0_Sold Work_Dated 12_04_26 - 12_04_26.xlsx",
@@ -596,7 +596,7 @@
  },
  "results": {
   "date": "2026-12-04",
-  "source": "0_Daily Job Detail_Dated 11_30_26 - 12_06_26.xlsx",
+  "source": "3_Daily Job Detail_Dated 12_01_26 - 12_07_26.xlsx",
   "firstTotal": 35760.57,
   "depts": {
    "Plumbing": {

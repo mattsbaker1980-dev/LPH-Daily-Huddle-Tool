@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-12-07T14:24:10.940Z",
+ "generatedAt": "2026-12-08T13:46:16.354Z",
  "plan": {
   "date": "2026-12-01",
   "capturedFrom": "1_Sold Work_Dated 12_01_26 - 12_01_26.xlsx",
@@ -613,7 +613,7 @@
  },
  "results": {
   "date": "2026-12-01",
-  "source": "0_Daily Job Detail_Dated 11_30_26 - 12_06_26.xlsx",
+  "source": "3_Daily Job Detail_Dated 12_01_26 - 12_07_26.xlsx",
   "firstTotal": 10849.79,
   "depts": {
    "Plumbing": {
@@ -625,15 +625,15 @@
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 2880,
-      "detail": "14 run vs 9 planned"
+      "amount": 2304,
+      "detail": "13 run vs 9 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -2464,
-      "detail": "7 of 14 converted (50% vs 72% plan)"
+      "amount": -1888,
+      "detail": "7 of 13 converted (54% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
@@ -654,8 +654,8 @@
       "key": "demand_fees",
       "cat": "demand",
       "label": "Fees on unconverted demand calls",
-      "amount": 300.95,
-      "detail": "4 call(s) with a dispatch/diagnostic fee"
+      "amount": 237,
+      "detail": "3 call(s) with a dispatch/diagnostic fee"
      },
      {
       "key": "spp_volume",
@@ -701,21 +701,28 @@
         "plannedAs": "excluded: Multi-day — counted on 11/25"
        }
       ]
+     },
+     {
+      "key": "wcn",
+      "cat": "wcn",
+      "label": "Revenue on warranty / callback / no-opportunity calls",
+      "amount": 63.95,
+      "detail": "1 job(s)"
      }
     ],
     "cats": {
      "demand": {
       "planned": 9,
-      "ran": 14,
+      "ran": 13,
       "converted": 7,
-      "convRate": 0.5,
+      "convRate": 0.5384615384615384,
       "planConv": 0.72,
       "avgTicket": 853.4942857142858,
       "planAvg": 800,
-      "revenue": 6275.41,
+      "revenue": 6211.46,
       "planRev": 5184,
       "plannedRan": 8,
-      "addedRan": 6,
+      "addedRan": 5,
       "missed": 0,
       "rescheduled": 1,
       "reclassed": 0
@@ -754,8 +761,8 @@
      },
      "wcn": {
       "planned": 2,
-      "ran": 2,
-      "revenue": 0
+      "ran": 3,
+      "revenue": 63.95
      }
     },
     "lists": {
@@ -946,7 +953,7 @@
        "dept": "Plumbing",
        "tech": "Robert R.",
        "techs": "Robert R.",
-       "opp": true,
+       "opp": false,
        "converted": false,
        "warranty": false,
        "recall": false,
@@ -956,7 +963,7 @@
        "estSales": 0,
        "scheduled": "2026-12-01",
        "isLead": false,
-       "cls": "demand",
+       "cls": "wcn",
        "planned": false,
        "plannedAs": null
       },
@@ -1242,12 +1249,12 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 50% vs 72% - Avg $853 vs $800 - Ran 14 vs 9 scheduled (1 rescheduled, 6 added). SPP: Conv 13% vs 40% - Avg $576 vs $350 - Ran 8 vs 10 scheduled (2 rescheduled). $240 approved for future install.",
+  "Plumbing": "Demand: Conv 54% vs 72% - Avg $853 vs $800 - Ran 13 vs 9 scheduled (1 rescheduled, 5 added). SPP: Conv 13% vs 40% - Avg $576 vs $350 - Ran 8 vs 10 scheduled (2 rescheduled). $240 approved for future install.",
   "Sewer Service": "Demand: Ran 0 vs 3 scheduled (1 rescheduled, 2 didn't run).",
   "Sewer Install": "Leads: Ran 2 vs 1 scheduled."
  },
  "whyLong": {
-  "Plumbing": "Plumbing beat projection by $786 ($7,370 vs $6,584). Ran 14 demand calls vs 9 planned (1 rescheduled, 6 added during the day) +$2,880; converted 7 of 14 (50% vs 72%) -$2,464; average demand ticket $853 vs $800 +$374 — Tylor's $2,611 water heater. Ran 8 SPP calls vs 10 planned (2 rescheduled) -$280; converted 1 of 8 (13% vs 40%) -$770; average SPP ticket $576 vs $350 +$226. $449 of sold work was added after the morning board (Nick's $449). $371 in dispatch fees on unconverted calls.",
+  "Plumbing": "Plumbing beat projection by $786 ($7,370 vs $6,584). Ran 13 demand calls vs 9 planned (1 rescheduled, 5 added during the day) +$2,304; converted 7 of 13 (54% vs 72%) -$1,888; average demand ticket $853 vs $800 +$374 — Tylor's $2,611 water heater. Ran 8 SPP calls vs 10 planned (2 rescheduled) -$280; converted 1 of 8 (13% vs 40%) -$770; average SPP ticket $576 vs $350 +$226. $449 of sold work was added after the morning board (Nick's $449). $307 in dispatch fees on unconverted calls.",
   "Sewer Service": "Sewer Service missed projection by $436 ($0 vs $436). Ran 0 demand calls vs 3 planned (1 rescheduled, 2 planned didn't run) -$436.",
   "Sewer Install": "Sewer Install beat projection by $3,480 ($3,480 vs $0). 2 sewer estimate visit(s) ran vs 1 scheduled."
  }
