@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-08T13:46:16.384Z",
+ "generatedAt": "2026-12-09T13:34:24.263Z",
  "plan": {
   "date": "2026-12-04",
   "capturedFrom": "0_Sold Work_Dated 12_04_26 - 12_04_26.xlsx",
@@ -596,11 +596,11 @@
  },
  "results": {
   "date": "2026-12-04",
-  "source": "3_Daily Job Detail_Dated 12_01_26 - 12_07_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 12_02_26 - 12_08_26.xlsx",
   "firstTotal": 35760.57,
   "depts": {
    "Plumbing": {
-    "actual": 22815.57,
+    "actual": 22105.62,
     "projection": 27740.56,
     "jobsCompleted": 22,
     "effects": [
@@ -654,6 +654,13 @@
       "amount": -104.4,
       "detail": "$298 avg vs $350 plan",
       "jobs": []
+     },
+     {
+      "key": "sold_diff",
+      "cat": "sold",
+      "label": "Planned sold work billed differently than scheduled",
+      "amount": -709.95,
+      "detail": "Tylor $8,429 vs $9,139"
      }
     ],
     "cats": {
@@ -692,7 +699,7 @@
      "sold": {
       "planned": 21156.56,
       "plannedJobs": 4,
-      "actual": 21156.56,
+      "actual": 20446.61,
       "done": [
        {
         "job": "442301631",
@@ -715,8 +722,8 @@
         "tech": "Tylor H.",
         "type": "Sold Work - Water Heater - Tankless Install",
         "planned": 9138.74,
-        "actual": 9138.74,
-        "diff": 0
+        "actual": 8428.79,
+        "diff": -709.95
        },
        {
         "job": "444092676",
@@ -849,12 +856,12 @@
      ],
      "added": [
       {
-       "job": "444657742",
+       "job": "444800857",
        "type": "Non-Repair - Plumbing",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Layne B.",
-       "techs": "Layne B.",
+       "tech": "Josh T.",
+       "techs": "Josh T.",
        "opp": false,
        "converted": false,
        "warranty": false,
@@ -870,12 +877,12 @@
        "plannedAs": null
       },
       {
-       "job": "444659189",
+       "job": "444657742",
        "type": "Non-Repair - Plumbing",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Ethan J.",
-       "techs": "Ethan J.",
+       "tech": "Layne B.",
+       "techs": "Layne B.",
        "opp": false,
        "converted": false,
        "warranty": false,
@@ -912,6 +919,27 @@
        "plannedAs": null
       },
       {
+       "job": "444659189",
+       "type": "Non-Repair - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Ethan J.",
+       "techs": "Ethan J.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-12-04",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
        "job": "444797892",
        "type": "Leak - Plumbing - Under Cabinet",
        "bu": "Plumbing Demand",
@@ -931,27 +959,6 @@
        "cls": "demand",
        "planned": false,
        "plannedAs": null
-      },
-      {
-       "job": "444800857",
-       "type": "Non-Repair - Plumbing",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Josh T.",
-       "techs": "Josh T.",
-       "opp": false,
-       "converted": false,
-       "warranty": false,
-       "recall": false,
-       "revenue": 0,
-       "soldBy": "",
-       "estimates": 0,
-       "estSales": 0,
-       "scheduled": "2026-12-04",
-       "isLead": false,
-       "cls": "wcn",
-       "planned": false,
-       "plannedAs": null
       }
      ]
     },
@@ -966,14 +973,14 @@
       }
      ]
     },
-    "variance": -4924.99,
+    "variance": -5634.94,
     "waived": [],
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
      "jobsAccounted": 22,
-     "sumOfJobs": 22815.57,
-     "explained": -4924.99,
+     "sumOfJobs": 22105.62,
+     "explained": -5634.94,
      "ok": true
     }
    },
@@ -1111,12 +1118,12 @@
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 50% vs 72% - Avg $295 vs $800 - Ran 6 vs 9 scheduled (2 didn't run, 2 went to warranty/callback, 1 added). SPP: Conv 33% vs 40% - Avg $298 vs $350 - Ran 6 vs 10 scheduled (4 rescheduled). $11,814 approved for future install.",
+  "Plumbing": "Demand: Conv 50% vs 72% - Avg $295 vs $800 - Ran 6 vs 9 scheduled (2 didn't run, 2 went to warranty/callback, 1 added). SPP: Conv 33% vs 40% - Avg $298 vs $350 - Ran 6 vs 10 scheduled (4 rescheduled). Sold work: $20,447 vs $21,157 scheduled. $11,814 approved for future install.",
   "Sewer Service": "Demand: Conv 100% vs 60% - Avg $425 vs $242 - Ran 1 vs 1 scheduled.",
   "Sewer Install": "On plan."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $4,925 ($22,816 vs $27,741). Ran 6 demand calls vs 9 planned (2 planned didn't run, 2 went to warranty/callback, 1 added during the day) -$1,728; converted 3 of 6 (50% vs 72%) -$1,056; average demand ticket $295 vs $800 -$1,514. Ran 6 SPP calls vs 10 planned (4 rescheduled).",
+  "Plumbing": "Plumbing missed projection by $5,635 ($22,106 vs $27,741). Ran 6 demand calls vs 9 planned (2 planned didn't run, 2 went to warranty/callback, 1 added during the day) -$1,728; converted 3 of 6 (50% vs 72%) -$1,056; average demand ticket $295 vs $800 -$1,514. Ran 6 SPP calls vs 10 planned (4 rescheduled).",
   "Sewer Service": "Sewer Service beat projection by $280 ($425 vs $145). Average demand ticket $425 vs $242 +$183.",
   "Sewer Install": "Sewer Install landed right on projection ($12,520 vs $12,520). 0 sewer estimate visit(s) ran vs 0 scheduled."
  }

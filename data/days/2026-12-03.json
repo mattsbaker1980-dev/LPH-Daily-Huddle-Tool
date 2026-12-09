@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generatedAt": "2026-12-08T13:46:16.369Z",
+ "generatedAt": "2026-12-09T13:34:24.257Z",
  "plan": {
   "date": "2026-12-03",
   "capturedFrom": "0_Sold Work_Dated 12_03_26 - 12_03_26.xlsx",
@@ -527,7 +527,7 @@
  },
  "results": {
   "date": "2026-12-03",
-  "source": "0_Daily Job Detail_Dated 11_30_26 - 12_06_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 12_02_26 - 12_08_26.xlsx",
   "firstTotal": 16629.28,
   "depts": {
    "Plumbing": {
@@ -615,7 +615,7 @@
       "converted": 7,
       "convRate": 0.875,
       "planConv": 0.72,
-      "avgTicket": 138.68857142857144,
+      "avgTicket": 138.6885714285714,
       "planAvg": 800,
       "revenue": 1019.82,
       "planRev": 4032,
@@ -750,7 +750,7 @@
        "appt": "13:30",
        "cls": "spp",
        "excluded": null,
-       "later": null
+       "later": "board:2026-12-09"
       },
       {
        "job": "443472503",
@@ -1000,27 +1000,6 @@
      "missed": [],
      "added": [
       {
-       "job": "444501359",
-       "type": "Drain Stoppage - Main Line",
-       "bu": "Sewer Service",
-       "dept": "Sewer Service",
-       "tech": "Nick E.",
-       "techs": "Nick E.",
-       "opp": true,
-       "converted": true,
-       "warranty": false,
-       "recall": false,
-       "revenue": 93,
-       "soldBy": "",
-       "estimates": 0,
-       "estSales": 0,
-       "scheduled": "2026-12-03",
-       "isLead": false,
-       "cls": "demand",
-       "planned": false,
-       "plannedAs": null
-      },
-      {
        "job": "444488360",
        "type": "Drain Stoppage - Main Line",
        "bu": "Sewer Service",
@@ -1035,6 +1014,27 @@
        "soldBy": "",
        "estimates": 3,
        "estSales": 339,
+       "scheduled": "2026-12-03",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "444501359",
+       "type": "Drain Stoppage - Main Line",
+       "bu": "Sewer Service",
+       "dept": "Sewer Service",
+       "tech": "Nick E.",
+       "techs": "Nick E.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 93,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
        "scheduled": "2026-12-03",
        "isLead": false,
        "cls": "demand",

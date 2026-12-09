@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T13:46:16.393Z",
+ "generatedAt": "2026-12-09T13:34:24.276Z",
  "plan": {
   "date": "2026-12-08",
   "capturedFrom": "0_Sold Work_Dated 12_08_26 - 12_08_26.xlsx",
@@ -542,7 +542,516 @@
    }
   }
  },
- "results": null,
- "why": {},
- "whyLong": {}
+ "results": {
+  "date": "2026-12-08",
+  "source": "0_Daily Job Detail_Dated 12_02_26 - 12_08_26.xlsx",
+  "firstTotal": 6680.21,
+  "depts": {
+   "Plumbing": {
+    "actual": 6531.21,
+    "projection": 10801.96,
+    "jobsCompleted": 32,
+    "effects": [
+     {
+      "key": "demand_volume",
+      "cat": "demand",
+      "label": "Demand calls run vs plan",
+      "amount": 2304,
+      "detail": "10 run vs 6 planned"
+     },
+     {
+      "key": "demand_conversion",
+      "cat": "demand",
+      "label": "Demand conversion",
+      "amount": -960,
+      "detail": "6 of 10 converted (60% vs 72% plan)"
+     },
+     {
+      "key": "demand_ticket",
+      "cat": "demand",
+      "label": "Demand average ticket",
+      "amount": -3734.85,
+      "detail": "$178 avg vs $800 plan",
+      "jobs": []
+     },
+     {
+      "key": "demand_fees",
+      "cat": "demand",
+      "label": "Fees on unconverted demand calls",
+      "amount": 128,
+      "detail": "2 call(s) with a dispatch/diagnostic fee"
+     },
+     {
+      "key": "spp_volume",
+      "cat": "spp",
+      "label": "SPP calls run vs plan",
+      "amount": -140,
+      "detail": "14 run vs 15 planned"
+     },
+     {
+      "key": "spp_conversion",
+      "cat": "spp",
+      "label": "SPP conversion",
+      "amount": -1610,
+      "detail": "1 of 14 converted (7% vs 40% plan)"
+     },
+     {
+      "key": "spp_ticket",
+      "cat": "spp",
+      "label": "SPP average ticket",
+      "amount": -207.9,
+      "detail": "$142 avg vs $350 plan",
+      "jobs": []
+     },
+     {
+      "key": "sold_diff",
+      "cat": "sold",
+      "label": "Planned sold work billed differently than scheduled",
+      "amount": -50,
+      "detail": "Josh $4,232 vs $4,282"
+     }
+    ],
+    "cats": {
+     "demand": {
+      "planned": 6,
+      "ran": 10,
+      "converted": 6,
+      "convRate": 0.6,
+      "planConv": 0.72,
+      "avgTicket": 177.52499999999998,
+      "planAvg": 800,
+      "revenue": 1193.15,
+      "planRev": 3456,
+      "plannedRan": 6,
+      "addedRan": 4,
+      "missed": 0,
+      "rescheduled": 0,
+      "reclassed": 0
+     },
+     "spp": {
+      "planned": 15,
+      "ran": 14,
+      "converted": 1,
+      "convRate": 0.07142857142857142,
+      "planConv": 0.4,
+      "avgTicket": 142.1,
+      "planAvg": 350,
+      "revenue": 142.1,
+      "planRev": 2100,
+      "plannedRan": 14,
+      "addedRan": 0,
+      "missed": 0,
+      "rescheduled": 1,
+      "reclassed": 0
+     },
+     "sold": {
+      "planned": 5245.96,
+      "plannedJobs": 4,
+      "actual": 5195.96,
+      "done": [
+       {
+        "job": "445243561",
+        "tech": "Bill P.",
+        "type": "Sold Work - Plumbing",
+        "planned": 0,
+        "actual": 0,
+        "diff": 0
+       },
+       {
+        "job": "445079105",
+        "tech": "Tylor H.",
+        "type": "Sold Work - Plumbing",
+        "planned": 0,
+        "actual": 0,
+        "diff": 0
+       },
+       {
+        "job": "443633098",
+        "tech": "Nick E.",
+        "type": "Sold Work - Plumbing",
+        "planned": 964.08,
+        "actual": 964.08,
+        "diff": 0
+       },
+       {
+        "job": "444641219",
+        "tech": "Josh R.",
+        "type": "Sold Work - Plumbing",
+        "planned": 4281.88,
+        "actual": 4231.88,
+        "diff": -50
+       }
+      ],
+      "missed": [],
+      "added": []
+     },
+     "wcn": {
+      "planned": 1,
+      "ran": 4,
+      "revenue": 0
+     }
+    },
+    "lists": {
+     "missed": [
+      {
+       "job": "441829072",
+       "type": "Plumbing System Check",
+       "bu": "Plumbing System Check",
+       "dept": "Plumbing",
+       "status": "Scheduled",
+       "techs": "Ethan J.",
+       "tags": "Member, SYS CK",
+       "opp": true,
+       "subtotal": 0,
+       "total": 0,
+       "soldBy": "",
+       "soldOn": "",
+       "appt": "09:27",
+       "cls": "spp",
+       "excluded": null,
+       "later": null
+      }
+     ],
+     "added": [
+      {
+       "job": "445313829",
+       "type": "Toilet Concern",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Nick E.",
+       "techs": "Nick E.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 139.28,
+       "soldBy": "",
+       "estimates": 2,
+       "estSales": 1084.94,
+       "scheduled": "2026-12-08",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "442549072",
+       "type": "Estimate - Plumbing - Functional",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Derrick B.",
+       "techs": "Derrick B.",
+       "opp": true,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 4,
+       "estSales": 0,
+       "scheduled": "2026-12-08",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "445271705",
+       "type": "Non-Repair - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Josh T.",
+       "techs": "Josh T.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-12-08",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "445269475",
+       "type": "Non-Repair - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Layne B.",
+       "techs": "Layne B.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-12-08",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "445269009",
+       "type": "Non-Repair - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Layne B.",
+       "techs": "Layne B.",
+       "opp": false,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-12-08",
+       "isLead": false,
+       "cls": "wcn",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "445310049",
+       "type": "Estimate - Plumbing - Non-Functional",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Robert R.",
+       "techs": "Robert R.",
+       "opp": true,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 0,
+       "soldBy": "",
+       "estimates": 1,
+       "estSales": 0,
+       "scheduled": "2026-12-08",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
+       "job": "445273783",
+       "type": "Water Treatment Concern",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Robert R.",
+       "techs": "Robert R.",
+       "opp": true,
+       "converted": false,
+       "warranty": false,
+       "recall": false,
+       "revenue": 49,
+       "soldBy": "",
+       "estimates": 1,
+       "estSales": 0,
+       "scheduled": "2026-12-08",
+       "isLead": false,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      }
+     ]
+    },
+    "future": {
+     "amount": 17979.84,
+     "jobs": [
+      {
+       "job": "445313829",
+       "tech": "Nick E.",
+       "type": "Toilet Concern",
+       "amount": 945.66
+      },
+      {
+       "job": "444999640",
+       "tech": "Josh T.",
+       "type": "Estimate - Tank Water Heater - Functional",
+       "amount": 17034.18
+      }
+     ]
+    },
+    "variance": -4270.75,
+    "waived": [],
+    "notesLoaded": true,
+    "unexplained": 0,
+    "check": {
+     "jobsAccounted": 32,
+     "sumOfJobs": 6531.21,
+     "explained": -4270.75,
+     "ok": true
+    }
+   },
+   "Sewer Service": {
+    "actual": 0,
+    "projection": 0,
+    "jobsCompleted": 0,
+    "effects": [
+     {
+      "key": "demand_volume",
+      "cat": "demand",
+      "label": "Demand calls run vs plan",
+      "amount": 0,
+      "detail": "0 run vs 0 planned"
+     },
+     {
+      "key": "demand_conversion",
+      "cat": "demand",
+      "label": "Demand conversion",
+      "amount": 0,
+      "detail": "0 of 0 converted (— vs 60% plan)"
+     },
+     {
+      "key": "demand_ticket",
+      "cat": "demand",
+      "label": "Demand average ticket",
+      "amount": 0,
+      "detail": "— avg vs $242 plan",
+      "jobs": []
+     }
+    ],
+    "cats": {
+     "demand": {
+      "planned": 0,
+      "ran": 0,
+      "converted": 0,
+      "convRate": null,
+      "planConv": 0.6,
+      "avgTicket": null,
+      "planAvg": 242,
+      "revenue": 0,
+      "planRev": 0,
+      "plannedRan": 0,
+      "addedRan": 0,
+      "missed": 0,
+      "rescheduled": 0,
+      "reclassed": 0
+     },
+     "sold": {
+      "planned": 0,
+      "plannedJobs": 0,
+      "actual": 0,
+      "done": [],
+      "missed": [],
+      "added": []
+     },
+     "wcn": {
+      "planned": 0,
+      "ran": 0,
+      "revenue": 0
+     }
+    },
+    "lists": {
+     "missed": [],
+     "added": []
+    },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
+    "variance": 0,
+    "waived": [],
+    "notesLoaded": true,
+    "unexplained": 0,
+    "check": {
+     "jobsAccounted": 0,
+     "sumOfJobs": 0,
+     "explained": 0,
+     "ok": true
+    }
+   },
+   "Sewer Install": {
+    "actual": 149,
+    "projection": 0,
+    "jobsCompleted": 2,
+    "effects": [
+     {
+      "key": "lead_rev",
+      "cat": "lead",
+      "label": "Revenue on sewer estimate visits",
+      "amount": 149,
+      "detail": "2 estimate visit(s)"
+     }
+    ],
+    "cats": {
+     "lead": {
+      "planned": 1,
+      "ran": 2,
+      "revenue": 149
+     },
+     "sold": {
+      "planned": 0,
+      "plannedJobs": 0,
+      "actual": 0,
+      "done": [],
+      "missed": [],
+      "added": []
+     },
+     "wcn": {
+      "planned": 0,
+      "ran": 0,
+      "revenue": 0
+     }
+    },
+    "lists": {
+     "missed": [],
+     "added": [
+      {
+       "job": "445247912",
+       "type": "Sewer Camera Video Inspection - Tech Lead",
+       "bu": "Sewer Installs",
+       "dept": "Sewer Install",
+       "tech": "Josh T.",
+       "techs": "Josh T.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 149,
+       "soldBy": "",
+       "estimates": 2,
+       "estSales": 149,
+       "scheduled": "2026-12-08",
+       "isLead": true,
+       "cls": "lead",
+       "planned": false,
+       "plannedAs": null
+      }
+     ]
+    },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
+    "variance": 149,
+    "waived": [],
+    "notesLoaded": true,
+    "unexplained": 0,
+    "check": {
+     "jobsAccounted": 2,
+     "sumOfJobs": 149,
+     "explained": 149,
+     "ok": true
+    }
+   }
+  }
+ },
+ "why": {
+  "Plumbing": "Demand: Conv 60% vs 72% - Avg $178 vs $800 - Ran 10 vs 6 scheduled (4 added). SPP: Conv 7% vs 40% - Avg $142 vs $350 - Ran 14 vs 15 scheduled (1 rescheduled). $17,980 approved for future install.",
+  "Sewer Service": "On plan.",
+  "Sewer Install": "Leads: Ran 2 vs 1 scheduled."
+ },
+ "whyLong": {
+  "Plumbing": "Plumbing missed projection by $4,271 ($6,531 vs $10,802). Ran 10 demand calls vs 6 planned (4 added during the day) +$2,304; converted 6 of 10 (60% vs 72%) -$960; average demand ticket $178 vs $800 -$3,735. Ran 14 SPP calls vs 15 planned (1 rescheduled); converted 1 of 14 (7% vs 40%) -$1,610.",
+  "Sewer Service": "Sewer Service landed right on projection ($0 vs $0).",
+  "Sewer Install": "Sewer Install beat projection by $149 ($149 vs $0). 2 sewer estimate visit(s) ran vs 1 scheduled."
+ }
 }

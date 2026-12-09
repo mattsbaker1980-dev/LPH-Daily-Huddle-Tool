@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generatedAt": "2026-12-08T13:46:16.360Z",
+ "generatedAt": "2026-12-09T13:34:24.249Z",
  "plan": {
   "date": "2026-12-02",
   "capturedFrom": "1_Sold Work_Dated 12_02_26 - 12_02_26.xlsx",
@@ -681,7 +681,7 @@
  },
  "results": {
   "date": "2026-12-02",
-  "source": "3_Daily Job Detail_Dated 12_01_26 - 12_07_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 12_02_26 - 12_08_26.xlsx",
   "firstTotal": 8487.01,
   "depts": {
    "Plumbing": {
@@ -915,7 +915,7 @@
        "appt": "10:30",
        "cls": "spp",
        "excluded": null,
-       "later": null
+       "later": "board:2026-12-09"
       },
       {
        "job": "441566527",
@@ -956,23 +956,23 @@
      ],
      "added": [
       {
-       "job": "444116015",
-       "type": "Sold Work - Plumbing",
+       "job": "444115379",
+       "type": "Faucet Concern",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Kevin J.",
-       "techs": "Kevin J.",
+       "tech": "Nick E.",
+       "techs": "Nick E.",
        "opp": true,
        "converted": true,
        "warranty": false,
        "recall": false,
-       "revenue": 632.83,
+       "revenue": 675.48,
        "soldBy": "",
-       "estimates": 0,
-       "estSales": 0,
+       "estimates": 1,
+       "estSales": 725.48,
        "scheduled": "2026-12-02",
        "isLead": false,
-       "cls": "sold",
+       "cls": "demand",
        "planned": false,
        "plannedAs": null
       },
@@ -1040,6 +1040,27 @@
        "plannedAs": null
       },
       {
+       "job": "444116015",
+       "type": "Sold Work - Plumbing",
+       "bu": "Plumbing Demand",
+       "dept": "Plumbing",
+       "tech": "Kevin J.",
+       "techs": "Kevin J.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 632.83,
+       "soldBy": "",
+       "estimates": 0,
+       "estSales": 0,
+       "scheduled": "2026-12-02",
+       "isLead": false,
+       "cls": "sold",
+       "planned": false,
+       "plannedAs": null
+      },
+      {
        "job": "444116460",
        "type": "Non-Repair - Plumbing",
        "bu": "Plumbing Demand",
@@ -1059,27 +1080,6 @@
        "cls": "wcn",
        "planned": false,
        "plannedAs": null
-      },
-      {
-       "job": "444115379",
-       "type": "Faucet Concern",
-       "bu": "Plumbing Demand",
-       "dept": "Plumbing",
-       "tech": "Nick E.",
-       "techs": "Nick E.",
-       "opp": true,
-       "converted": true,
-       "warranty": false,
-       "recall": false,
-       "revenue": 675.48,
-       "soldBy": "",
-       "estimates": 1,
-       "estSales": 725.48,
-       "scheduled": "2026-12-02",
-       "isLead": false,
-       "cls": "demand",
-       "planned": false,
-       "plannedAs": null
       }
      ]
     },
@@ -1093,16 +1093,16 @@
        "amount": 5.93
       },
       {
-       "job": "444084776",
-       "tech": "Derrick B.",
-       "type": "Water Heater Concern - Tank - Age 7+",
-       "amount": 10866.83
-      },
-      {
        "job": "443953960",
        "tech": "Derrick B.",
        "type": "Faucet Concern",
        "amount": 14.95
+      },
+      {
+       "job": "444115379",
+       "tech": "Nick E.",
+       "type": "Faucet Concern",
+       "amount": 50
       },
       {
        "job": "444116068",
@@ -1111,10 +1111,10 @@
        "amount": 9460
       },
       {
-       "job": "444115379",
-       "tech": "Nick E.",
-       "type": "Faucet Concern",
-       "amount": 50
+       "job": "444084776",
+       "tech": "Derrick B.",
+       "type": "Water Heater Concern - Tank - Age 7+",
+       "amount": 10866.83
       }
      ]
     },
@@ -1178,8 +1178,8 @@
       "planRev": 145.2,
       "plannedRan": 0,
       "addedRan": 0,
-      "missed": 1,
-      "rescheduled": 0,
+      "missed": 0,
+      "rescheduled": 1,
       "reclassed": 0
      },
      "sold": {
@@ -1214,7 +1214,7 @@
        "appt": "12:00",
        "cls": "demand",
        "excluded": null,
-       "later": null
+       "later": "board:2026-12-09"
       }
      ],
      "added": []
@@ -1297,12 +1297,12 @@
  },
  "why": {
   "Plumbing": "Demand: Conv 67% vs 72% - Avg $656 vs $800 - Ran 15 vs 11 scheduled (4 added). SPP: Conv 0% vs 40% - Ran 8 vs 14 scheduled (6 rescheduled). Sold work: $1,813 vs $1,231 scheduled. 1 dispatch fee not charged ($79 – no reason in notes). $20,398 approved for future install.",
-  "Sewer Service": "Demand: Ran 0 vs 1 scheduled (1 didn't run).",
+  "Sewer Service": "Demand: Ran 0 vs 1 scheduled (1 rescheduled).",
   "Sewer Install": "1 dispatch fee not charged ($79 – no reason in notes). Leads: Ran 1 vs 1 scheduled. $12,520 approved for future install."
  },
  "whyLong": {
   "Plumbing": "Plumbing missed projection by $1,055 ($8,472 vs $9,527). Ran 15 demand calls vs 11 planned (4 added during the day) +$2,304; converted 10 of 15 (67% vs 72%) -$640; average demand ticket $656 vs $800 -$1,439. Ran 8 SPP calls vs 14 planned (6 rescheduled) -$840; converted 0 of 8 (0% vs 40%) -$1,120. $633 of sold work was added after the morning board (Kevin's $633).",
-  "Sewer Service": "Sewer Service missed projection by $145 ($0 vs $145). Ran 0 demand calls vs 1 planned (1 planned didn't run).",
+  "Sewer Service": "Sewer Service missed projection by $145 ($0 vs $145). Ran 0 demand calls vs 1 planned (1 rescheduled).",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 1 sewer estimate visit(s) ran vs 1 scheduled."
  }
 }
