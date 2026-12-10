@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-09T13:34:24.263Z",
+ "generatedAt": "2026-12-10T13:46:10.671Z",
  "plan": {
   "date": "2026-12-04",
   "capturedFrom": "0_Sold Work_Dated 12_04_26 - 12_04_26.xlsx",
@@ -596,7 +596,7 @@
  },
  "results": {
   "date": "2026-12-04",
-  "source": "0_Daily Job Detail_Dated 12_02_26 - 12_08_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 12_03_26 - 12_09_26.xlsx",
   "firstTotal": 35760.57,
   "depts": {
    "Plumbing": {
@@ -856,12 +856,12 @@
      ],
      "added": [
       {
-       "job": "444800857",
+       "job": "444654006",
        "type": "Non-Repair - Plumbing",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Josh T.",
-       "techs": "Josh T.",
+       "tech": "Robert R.",
+       "techs": "Robert R.",
        "opp": false,
        "converted": false,
        "warranty": false,
@@ -898,12 +898,12 @@
        "plannedAs": null
       },
       {
-       "job": "444654006",
+       "job": "444800857",
        "type": "Non-Repair - Plumbing",
        "bu": "Plumbing Demand",
        "dept": "Plumbing",
-       "tech": "Robert R.",
-       "techs": "Robert R.",
+       "tech": "Josh T.",
+       "techs": "Josh T.",
        "opp": false,
        "converted": false,
        "warranty": false,

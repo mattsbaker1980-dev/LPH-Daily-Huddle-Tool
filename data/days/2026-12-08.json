@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-09T13:34:24.276Z",
+ "generatedAt": "2026-12-10T13:46:10.682Z",
  "plan": {
   "date": "2026-12-08",
   "capturedFrom": "0_Sold Work_Dated 12_08_26 - 12_08_26.xlsx",
@@ -544,7 +544,7 @@
  },
  "results": {
   "date": "2026-12-08",
-  "source": "0_Daily Job Detail_Dated 12_02_26 - 12_08_26.xlsx",
+  "source": "0_Daily Job Detail_Dated 12_03_26 - 12_09_26.xlsx",
   "firstTotal": 6680.21,
   "depts": {
    "Plumbing": {
@@ -556,30 +556,30 @@
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 2304,
-      "detail": "10 run vs 6 planned"
+      "amount": 1728,
+      "detail": "9 run vs 6 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": -960,
-      "detail": "6 of 10 converted (60% vs 72% plan)"
+      "amount": 416,
+      "detail": "7 of 9 converted (78% vs 72% plan)"
      },
      {
       "key": "demand_ticket",
       "cat": "demand",
       "label": "Demand average ticket",
-      "amount": -3734.85,
-      "detail": "$178 avg vs $800 plan",
+      "amount": -4534.85,
+      "detail": "$152 avg vs $800 plan",
       "jobs": []
      },
      {
       "key": "demand_fees",
       "cat": "demand",
       "label": "Fees on unconverted demand calls",
-      "amount": 128,
-      "detail": "2 call(s) with a dispatch/diagnostic fee"
+      "amount": 49,
+      "detail": "1 call(s) with a dispatch/diagnostic fee"
      },
      {
       "key": "spp_volume",
@@ -608,25 +608,32 @@
       "cat": "sold",
       "label": "Planned sold work billed differently than scheduled",
       "amount": -50,
-      "detail": "Josh $4,232 vs $4,282"
+      "detail": "Ethan $4,232 vs $4,282"
+     },
+     {
+      "key": "wcn",
+      "cat": "wcn",
+      "label": "Revenue on warranty / callback / no-opportunity calls",
+      "amount": 79,
+      "detail": "1 job(s)"
      }
     ],
     "cats": {
      "demand": {
       "planned": 6,
-      "ran": 10,
-      "converted": 6,
-      "convRate": 0.6,
+      "ran": 9,
+      "converted": 7,
+      "convRate": 0.7777777777777778,
       "planConv": 0.72,
-      "avgTicket": 177.52499999999998,
+      "avgTicket": 152.16428571428568,
       "planAvg": 800,
-      "revenue": 1193.15,
+      "revenue": 1114.15,
       "planRev": 3456,
-      "plannedRan": 6,
+      "plannedRan": 5,
       "addedRan": 4,
       "missed": 0,
       "rescheduled": 0,
-      "reclassed": 0
+      "reclassed": 1
      },
      "spp": {
       "planned": 15,
@@ -675,7 +682,7 @@
        },
        {
         "job": "444641219",
-        "tech": "Josh R.",
+        "tech": "Ethan J.",
         "type": "Sold Work - Plumbing",
         "planned": 4281.88,
         "actual": 4231.88,
@@ -687,8 +694,8 @@
      },
      "wcn": {
       "planned": 1,
-      "ran": 4,
-      "revenue": 0
+      "ran": 5,
+      "revenue": 79
      }
     },
     "lists": {
@@ -825,14 +832,14 @@
        "dept": "Plumbing",
        "tech": "Robert R.",
        "techs": "Robert R.",
-       "opp": true,
-       "converted": false,
+       "opp": false,
+       "converted": true,
        "warranty": false,
        "recall": false,
        "revenue": 0,
        "soldBy": "",
        "estimates": 1,
-       "estSales": 0,
+       "estSales": 305.58,
        "scheduled": "2026-12-08",
        "isLead": false,
        "cls": "demand",
@@ -863,7 +870,7 @@
      ]
     },
     "future": {
-     "amount": 17979.84,
+     "amount": 18285.42,
      "jobs": [
       {
        "job": "445313829",
@@ -876,6 +883,12 @@
        "tech": "Josh T.",
        "type": "Estimate - Tank Water Heater - Functional",
        "amount": 17034.18
+      },
+      {
+       "job": "445310049",
+       "tech": "Robert R.",
+       "type": "Estimate - Plumbing - Non-Functional",
+       "amount": 305.58
       }
      ]
     },
@@ -891,49 +904,115 @@
     }
    },
    "Sewer Service": {
-    "actual": 0,
+    "actual": 149,
     "projection": 0,
-    "jobsCompleted": 0,
+    "jobsCompleted": 1,
     "effects": [
      {
       "key": "demand_volume",
       "cat": "demand",
       "label": "Demand calls run vs plan",
-      "amount": 0,
-      "detail": "0 run vs 0 planned"
+      "amount": 145.2,
+      "detail": "1 run vs 0 planned"
      },
      {
       "key": "demand_conversion",
       "cat": "demand",
       "label": "Demand conversion",
-      "amount": 0,
-      "detail": "0 of 0 converted (— vs 60% plan)"
+      "amount": 96.8,
+      "detail": "1 of 1 converted (100% vs 60% plan)"
      },
      {
       "key": "demand_ticket",
       "cat": "demand",
       "label": "Demand average ticket",
-      "amount": 0,
-      "detail": "— avg vs $242 plan",
+      "amount": -93,
+      "detail": "$149 avg vs $242 plan",
       "jobs": []
      }
     ],
     "cats": {
      "demand": {
       "planned": 0,
-      "ran": 0,
-      "converted": 0,
-      "convRate": null,
+      "ran": 1,
+      "converted": 1,
+      "convRate": 1,
       "planConv": 0.6,
-      "avgTicket": null,
+      "avgTicket": 149,
       "planAvg": 242,
-      "revenue": 0,
+      "revenue": 149,
       "planRev": 0,
       "plannedRan": 0,
-      "addedRan": 0,
+      "addedRan": 1,
       "missed": 0,
       "rescheduled": 0,
       "reclassed": 0
+     },
+     "sold": {
+      "planned": 0,
+      "plannedJobs": 0,
+      "actual": 0,
+      "done": [],
+      "missed": [],
+      "added": []
+     },
+     "wcn": {
+      "planned": 0,
+      "ran": 0,
+      "revenue": 0
+     }
+    },
+    "lists": {
+     "missed": [],
+     "added": [
+      {
+       "job": "445247912",
+       "type": "Sewer Camera Video Inspection - Tech Lead",
+       "bu": "Sewer Service",
+       "dept": "Sewer Service",
+       "tech": "Josh T.",
+       "techs": "Josh T.",
+       "opp": true,
+       "converted": true,
+       "warranty": false,
+       "recall": false,
+       "revenue": 149,
+       "soldBy": "",
+       "estimates": 2,
+       "estSales": 149,
+       "scheduled": "2026-12-08",
+       "isLead": true,
+       "cls": "demand",
+       "planned": false,
+       "plannedAs": null
+      }
+     ]
+    },
+    "future": {
+     "amount": 0,
+     "jobs": []
+    },
+    "variance": 149,
+    "waived": [],
+    "notesLoaded": true,
+    "unexplained": 0,
+    "check": {
+     "jobsAccounted": 1,
+     "sumOfJobs": 149,
+     "explained": 149,
+     "ok": true
+    }
+   },
+   "Sewer Install": {
+    "actual": 0,
+    "projection": 0,
+    "jobsCompleted": 1,
+    "effects": [],
+    "cats": {
+     "lead": {
+      "planned": 1,
+      "ran": 1,
+      "revenue": 0
      },
      "sold": {
       "planned": 0,
@@ -962,96 +1041,22 @@
     "notesLoaded": true,
     "unexplained": 0,
     "check": {
-     "jobsAccounted": 0,
+     "jobsAccounted": 1,
      "sumOfJobs": 0,
      "explained": 0,
-     "ok": true
-    }
-   },
-   "Sewer Install": {
-    "actual": 149,
-    "projection": 0,
-    "jobsCompleted": 2,
-    "effects": [
-     {
-      "key": "lead_rev",
-      "cat": "lead",
-      "label": "Revenue on sewer estimate visits",
-      "amount": 149,
-      "detail": "2 estimate visit(s)"
-     }
-    ],
-    "cats": {
-     "lead": {
-      "planned": 1,
-      "ran": 2,
-      "revenue": 149
-     },
-     "sold": {
-      "planned": 0,
-      "plannedJobs": 0,
-      "actual": 0,
-      "done": [],
-      "missed": [],
-      "added": []
-     },
-     "wcn": {
-      "planned": 0,
-      "ran": 0,
-      "revenue": 0
-     }
-    },
-    "lists": {
-     "missed": [],
-     "added": [
-      {
-       "job": "445247912",
-       "type": "Sewer Camera Video Inspection - Tech Lead",
-       "bu": "Sewer Installs",
-       "dept": "Sewer Install",
-       "tech": "Josh T.",
-       "techs": "Josh T.",
-       "opp": true,
-       "converted": true,
-       "warranty": false,
-       "recall": false,
-       "revenue": 149,
-       "soldBy": "",
-       "estimates": 2,
-       "estSales": 149,
-       "scheduled": "2026-12-08",
-       "isLead": true,
-       "cls": "lead",
-       "planned": false,
-       "plannedAs": null
-      }
-     ]
-    },
-    "future": {
-     "amount": 0,
-     "jobs": []
-    },
-    "variance": 149,
-    "waived": [],
-    "notesLoaded": true,
-    "unexplained": 0,
-    "check": {
-     "jobsAccounted": 2,
-     "sumOfJobs": 149,
-     "explained": 149,
      "ok": true
     }
    }
   }
  },
  "why": {
-  "Plumbing": "Demand: Conv 60% vs 72% - Avg $178 vs $800 - Ran 10 vs 6 scheduled (4 added). SPP: Conv 7% vs 40% - Avg $142 vs $350 - Ran 14 vs 15 scheduled (1 rescheduled). $17,980 approved for future install.",
-  "Sewer Service": "On plan.",
-  "Sewer Install": "Leads: Ran 2 vs 1 scheduled."
+  "Plumbing": "Demand: Conv 78% vs 72% - Avg $152 vs $800 - Ran 9 vs 6 scheduled (1 went to warranty/callback, 4 added). SPP: Conv 7% vs 40% - Avg $142 vs $350 - Ran 14 vs 15 scheduled (1 rescheduled). $18,285 approved for future install.",
+  "Sewer Service": "Demand: Conv 100% vs 60% - Avg $149 vs $242 - Ran 1 vs 0 scheduled (1 added).",
+  "Sewer Install": "Leads: Ran 1 vs 1 scheduled."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $4,271 ($6,531 vs $10,802). Ran 10 demand calls vs 6 planned (4 added during the day) +$2,304; converted 6 of 10 (60% vs 72%) -$960; average demand ticket $178 vs $800 -$3,735. Ran 14 SPP calls vs 15 planned (1 rescheduled); converted 1 of 14 (7% vs 40%) -$1,610.",
-  "Sewer Service": "Sewer Service landed right on projection ($0 vs $0).",
-  "Sewer Install": "Sewer Install beat projection by $149 ($149 vs $0). 2 sewer estimate visit(s) ran vs 1 scheduled."
+  "Plumbing": "Plumbing missed projection by $4,271 ($6,531 vs $10,802). Ran 9 demand calls vs 6 planned (1 went to warranty/callback, 4 added during the day) +$1,728; converted 7 of 9 (78% vs 72%) +$416; average demand ticket $152 vs $800 -$4,535. Ran 14 SPP calls vs 15 planned (1 rescheduled); converted 1 of 14 (7% vs 40%) -$1,610.",
+  "Sewer Service": "Sewer Service beat projection by $149 ($149 vs $0). Ran 1 demand calls vs 0 planned (1 added during the day).",
+  "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 1 sewer estimate visit(s) ran vs 1 scheduled."
  }
 }
