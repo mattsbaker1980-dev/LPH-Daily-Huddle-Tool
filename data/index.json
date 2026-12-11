@@ -1,19 +1,39 @@
 {
- "updatedAt": "2026-12-10T13:46:10.690Z",
- "today": "2026-12-10",
- "yesterday": "2026-12-09",
+ "updatedAt": "2026-12-11T13:38:06.262Z",
+ "today": "2026-12-11",
+ "yesterday": "2026-12-10",
  "days": [
+  {
+   "date": "2026-12-11",
+   "hasPlan": true,
+   "hasResults": false,
+   "projection": {
+    "Plumbing": 14183.88,
+    "Sewer Service": 145.2,
+    "Sewer Install": 12960
+   },
+   "actual": null,
+   "checks": null
+  },
   {
    "date": "2026-12-10",
    "hasPlan": true,
-   "hasResults": false,
+   "hasResults": true,
    "projection": {
     "Plumbing": 7427,
     "Sewer Service": 1425.33,
     "Sewer Install": 7720
    },
-   "actual": null,
-   "checks": null
+   "actual": {
+    "Plumbing": 11324.21,
+    "Sewer Service": 1373.13,
+    "Sewer Install": 79
+   },
+   "checks": {
+    "Plumbing": true,
+    "Sewer Service": true,
+    "Sewer Install": true
+   }
   },
   {
    "date": "2026-12-09",

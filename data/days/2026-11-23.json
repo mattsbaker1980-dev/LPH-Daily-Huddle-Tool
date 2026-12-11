@@ -1,6 +1,6 @@
 {
  "date": "2026-11-23",
- "generatedAt": "2026-12-10T13:46:10.600Z",
+ "generatedAt": "2026-12-11T13:38:06.171Z",
  "plan": {
   "date": "2026-11-23",
   "capturedFrom": "0_Sold Work_Dated 11_23_26 - 11_23_26.xlsx",
@@ -683,7 +683,7 @@
         "tech": "Derrick",
         "type": "Sold Work - Plumbing",
         "planned": 719,
-        "later": "board:2026-11-24"
+        "later": "2026-12-10"
        }
       ]
      },
@@ -756,7 +756,7 @@
         "tech": "Derrick",
         "type": "Sold Work - Plumbing",
         "planned": 719,
-        "later": "board:2026-11-24"
+        "later": "2026-12-10"
        }
       ],
       "added": []
@@ -875,7 +875,7 @@
        "appt": "09:00",
        "cls": "sold",
        "excluded": null,
-       "later": "board:2026-11-24"
+       "later": "2026-12-10"
       }
      ],
      "added": [
@@ -1330,7 +1330,7 @@
   "Sewer Install": "On plan."
  },
  "whyLong": {
-  "Plumbing": "Plumbing missed projection by $1,585 ($5,488 vs $7,073). Ran 12 demand calls vs 7 planned (5 added during the day) +$2,880; converted 9 of 12 (75% vs 72%) +$288; average demand ticket $410 vs $800 -$3,512. Ran 10 SPP calls vs 13 planned (3 rescheduled) -$420; average SPP ticket $273 vs $350 -$309. $719 of scheduled sold work didn't finish (Derrick's $719 sold work, now on 11/24).",
+  "Plumbing": "Plumbing missed projection by $1,585 ($5,488 vs $7,073). Ran 12 demand calls vs 7 planned (5 added during the day) +$2,880; converted 9 of 12 (75% vs 72%) +$288; average demand ticket $410 vs $800 -$3,512. Ran 10 SPP calls vs 13 planned (3 rescheduled) -$420; average SPP ticket $273 vs $350 -$309. $719 of scheduled sold work didn't finish (Derrick's $719 sold work, completed 12/10).",
   "Sewer Service": "Sewer Service beat projection by $426 ($571 vs $145). Ran 2 demand calls vs 1 planned (1 planned didn't run, 2 added during the day); converted 2 of 2 (100% vs 60%) +$194.",
   "Sewer Install": "Sewer Install landed right on projection ($0 vs $0). 0 sewer estimate visit(s) ran vs 0 scheduled."
  }
